@@ -22,161 +22,62 @@
   "usgs_summary": {
     "site_name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
     "water_temp_f": null,
-    "flow_cfs": 207.0,
-    "gage_height_ft": 4.52,
+    "flow_cfs": 158.0,
+    "gage_height_ft": 4.21,
     "turbidity": null,
-    "observed_at": "2026-12-01T08:00:00.000-05:00"
+    "observed_at": "2026-12-02T06:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.23,
+    "pressure_inhg": 30.26,
     "air_temp": {
-      "current_f": 35,
-      "low_f": 32.0,
-      "high_f": 60.0
+      "current_f": 32,
+      "low_f": 36.0,
+      "high_f": 61.0
     },
     "sky_cover": {
-      "min": 0,
-      "max": 64,
-      "avg": 23.8
+      "min": 11,
+      "max": 95,
+      "avg": 61.44
     },
     "humidity": {
-      "min": 45,
+      "min": 50,
       "max": 100,
-      "avg": 73.15
+      "avg": 78.58
     },
     "rain": {
-      "max_probability_percent": null,
-      "expected_inches": 0.0
+      "max_probability_percent": 80,
+      "expected_inches": 0.22
     },
     "wind": {
-      "avg_mph": 1.8,
-      "max_gust_mph": 11.5,
-      "predominant_direction": "ENE"
+      "avg_mph": 1.6,
+      "max_gust_mph": 6.9,
+      "predominant_direction": ""
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "morning": {},
       "afternoon": {
         "sky_cover": {
-          "min": 2,
-          "max": 35,
-          "avg": 16.0
+          "min": 11,
+          "max": 25,
+          "avg": 17.5
         },
         "humidity": {
-          "min": 51,
-          "max": 81,
-          "avg": 64.25
+          "min": 52,
+          "max": 85,
+          "avg": 65.0
         },
         "air_temp_f": {
-          "min": 36.0,
-          "max": 53.0,
-          "avg": 46.2
-        },
-        "wind_mph": {
-          "min": 2.3,
-          "max": 4.6,
-          "avg": 3.45
-        },
-        "wind_gust_mph": {
-          "min": 5.8,
-          "max": 11.5,
-          "avg": 8.95
-        }
-      },
-      "evening": {
-        "sky_cover": {
-          "min": 0,
-          "max": 28,
-          "avg": 6.4
-        },
-        "humidity": {
-          "min": 45,
-          "max": 63,
-          "avg": 49.5
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 48.0,
+          "min": 41.0,
           "max": 56.0,
-          "avg": 53.2
+          "avg": 49.75
         },
         "wind_mph": {
-          "min": 1.2,
-          "max": 3.5,
-          "avg": 2.33
-        },
-        "wind_gust_mph": {
-          "min": 5.8,
-          "max": 10.4,
-          "avg": 8.38
-        }
-      }
-    },
-    "day2": {
-      "date": "2026-12-01",
-      "morning": {
-        "sky_cover": {
-          "min": 2,
-          "max": 7,
-          "avg": 4.0
-        },
-        "humidity": {
-          "min": 98,
-          "max": 100,
-          "avg": 99.0
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 32.0,
-          "max": 36.0,
-          "avg": 34.0
-        },
-        "wind_mph": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "wind_gust_mph": {
           "min": 2.3,
-          "max": 3.5,
-          "avg": 2.9
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 8,
-          "max": 24,
-          "avg": 14.17
-        },
-        "humidity": {
-          "min": 53,
-          "max": 100,
-          "avg": 72.4
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 34.0,
-          "max": 57.0,
-          "avg": 47.6
-        },
-        "wind_mph": {
-          "min": 1.2,
           "max": 2.3,
-          "avg": 1.75
+          "avg": 2.3
         },
         "wind_gust_mph": {
           "min": 3.5,
@@ -186,14 +87,14 @@
       },
       "evening": {
         "sky_cover": {
-          "min": 20,
-          "max": 61,
-          "avg": 31.33
+          "min": 17,
+          "max": 44,
+          "avg": 29.6
         },
         "humidity": {
           "min": 50,
-          "max": 69,
-          "avg": 56.4
+          "max": 68,
+          "avg": 56.2
         },
         "rain_inches": {
           "min": 0.0,
@@ -201,9 +102,9 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 53.0,
+          "min": 52.0,
           "max": 60.0,
-          "avg": 57.25
+          "avg": 57.33
         },
         "wind_mph": {
           "min": 0.0,
@@ -214,6 +115,100 @@
           "min": 3.5,
           "max": 5.8,
           "avg": 4.63
+        }
+      }
+    },
+    "day2": {
+      "date": "2026-12-02",
+      "morning": {
+        "sky_cover": {
+          "min": 42,
+          "max": 63,
+          "avg": 51.71
+        },
+        "humidity": {
+          "min": 100,
+          "max": 100,
+          "avg": 100.0
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 36.0,
+          "max": 39.0,
+          "avg": 37.5
+        },
+        "wind_mph": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 54,
+          "max": 78,
+          "avg": 65.83
+        },
+        "humidity": {
+          "min": 63,
+          "max": 100,
+          "avg": 81.0
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 37.0,
+          "max": 58.0,
+          "avg": 49.6
+        },
+        "wind_mph": {
+          "min": 1.2,
+          "max": 2.3,
+          "avg": 1.75
+        },
+        "wind_gust_mph": {
+          "min": 2.3,
+          "max": 6.9,
+          "avg": 4.62
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 82,
+          "max": 92,
+          "avg": 86.17
+        },
+        "humidity": {
+          "min": 62,
+          "max": 81,
+          "avg": 69.4
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 55.0,
+          "max": 61.0,
+          "avg": 58.8
+        },
+        "wind_mph": {
+          "min": 1.2,
+          "max": 3.5,
+          "avg": 2.33
+        },
+        "wind_gust_mph": {
+          "min": 4.6,
+          "max": 5.8,
+          "avg": 5.2
         }
       }
     }
@@ -287,9 +282,9 @@
     "Use SEO-friendly language like fishing report, trout fishing, stocked, hatches, and recommended flies."
   ],
   "angler_analysis": {
-    "quality_score": 4.0,
-    "quality_label": "Fair",
-    "best_window": "day1 morning",
+    "quality_score": 6.0,
+    "quality_label": "Fair to good",
+    "best_window": "day2 morning",
     "water_temp_read": {
       "status": "unknown",
       "read": "Water temperature is unavailable.",
@@ -298,20 +293,20 @@
       "score_adjustment": 0
     },
     "light_pressure_read": {
-      "status": "bright_high_pressure",
-      "read": "High pressure and low cloud cover make this fishable but technical.",
+      "status": "cloudy",
+      "read": "Higher cloud cover should reduce overhead exposure and may improve fish confidence.",
       "positioning": [
-        "shade",
-        "deeper runs",
-        "undercut banks",
-        "structure"
+        "runs",
+        "riffle edges",
+        "banks",
+        "feeding lanes"
       ],
       "tactics": [
-        "smaller natural flies",
-        "careful drifts",
-        "less aggressive presentations"
+        "soft hackles",
+        "streamers",
+        "nymphs"
       ],
-      "score_adjustment": -1.0
+      "score_adjustment": 1.0
     },
     "pressure_trend_read": {
       "status": "unknown",
@@ -327,32 +322,28 @@
     "expected_trout_behavior": "Expect trout to favor the most comfortable feeding lanes while staying close to cover when light is high.",
     "presentation_style": "Prioritize clean drifts, smaller natural patterns, and stocked-trout attractors where appropriate.",
     "likely_trout_positioning": [
-      "shade",
-      "deeper runs",
-      "undercut banks",
-      "structure"
+      "runs",
+      "riffle edges",
+      "banks",
+      "feeding lanes"
     ],
     "recommended_tactics": [
-      "smaller natural flies",
-      "careful drifts",
-      "less aggressive presentations"
+      "soft hackles",
+      "streamers",
+      "nymphs"
     ],
     "recommended_fly_keys": [
-      "zebra_midge",
-      "pheasant_tail",
-      "haresear"
+      "woolly_bugger",
+      "duracell"
     ],
     "fly_reasoning": {
-      "zebra_midge": "Small and natural for clear, pressured, technical conditions.",
-      "pheasant_tail": "A reliable natural nymph when trout are feeding but cautious.",
-      "haresear": "General-purpose natural nymph for seams and runs."
+      "woolly_bugger": "Useful if clouds, stain, or low light make fish more willing to chase.",
+      "duracell": "A strong attractor nymph when fish will move a little but are not fully aggressive."
     },
-    "caution_notes": [
-      "Bright/high-pressure conditions may make fish cover-oriented and less forgiving."
-    ],
+    "caution_notes": [],
     "reasoning": [
       "Water temperature is unavailable.",
-      "High pressure and low cloud cover make this fishable but technical.",
+      "Higher cloud cover should reduce overhead exposure and may improve fish confidence.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
