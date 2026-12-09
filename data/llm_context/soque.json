@@ -22,73 +22,41 @@
   "usgs_summary": {
     "site_name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
     "water_temp_f": null,
-    "flow_cfs": 260.0,
-    "gage_height_ft": 4.83,
+    "flow_cfs": 218.0,
+    "gage_height_ft": 4.59,
     "turbidity": null,
-    "observed_at": "2026-12-08T09:00:00.000-05:00"
+    "observed_at": "2026-12-08T20:00:00.000-05:00"
   },
   "weather_summary": {
     "pressure_inhg": null,
     "air_temp": {
-      "current_f": 56,
+      "current_f": 40,
       "low_f": 36.0,
       "high_f": 54.0
     },
     "sky_cover": {
       "min": 11,
       "max": 95,
-      "avg": 63.45
+      "avg": 58.65
     },
     "humidity": {
-      "min": 42,
+      "min": 44,
       "max": 100,
-      "avg": 75.71
+      "avg": 75.58
     },
     "rain": {
       "max_probability_percent": 48,
       "expected_inches": 0.01
     },
     "wind": {
-      "avg_mph": 4.1,
-      "max_gust_mph": 24.2,
-      "predominant_direction": "E"
+      "avg_mph": 7.1,
+      "max_gust_mph": 28.8,
+      "predominant_direction": "NE"
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-08",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
-        "sky_cover": {
-          "min": 37,
-          "max": 62,
-          "avg": 45.75
-        },
-        "humidity": {
-          "min": 42,
-          "max": 56,
-          "avg": 48.33
-        },
-        "air_temp_f": {
-          "min": 49.0,
-          "max": 54.0,
-          "avg": 51.5
-        },
-        "wind_mph": {
-          "min": 2.3,
-          "max": 4.6,
-          "avg": 3.47
-        },
-        "wind_gust_mph": {
-          "min": 5.8,
-          "max": 10.4,
-          "avg": 8.07
-        }
-      }
-    },
-    "day2": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "morning": {
         "sky_cover": {
           "min": 67,
@@ -99,6 +67,11 @@
           "min": 80,
           "max": 85,
           "avg": 82.0
+        },
+        "rain_probability": {
+          "min": 1,
+          "max": 1,
+          "avg": 1.0
         },
         "rain_inches": {
           "min": 0.0,
@@ -153,9 +126,9 @@
           "avg": 1.2
         },
         "wind_gust_mph": {
-          "min": 3.5,
+          "min": 4.6,
           "max": 4.6,
-          "avg": 4.05
+          "avg": 4.6
         }
       },
       "evening": {
@@ -193,6 +166,120 @@
           "min": 4.6,
           "max": 5.8,
           "avg": 5.2
+        }
+      }
+    },
+    "day2": {
+      "date": "2026-12-09",
+      "morning": {
+        "sky_cover": {
+          "min": 41,
+          "max": 86,
+          "avg": 66.43
+        },
+        "humidity": {
+          "min": 99,
+          "max": 100,
+          "avg": 99.5
+        },
+        "rain_probability": {
+          "min": 12,
+          "max": 42,
+          "avg": 21.5
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 40.0,
+          "max": 44.0,
+          "avg": 42.0
+        },
+        "wind_mph": {
+          "min": 2.3,
+          "max": 2.3,
+          "avg": 2.3
+        },
+        "wind_gust_mph": {
+          "min": 5.8,
+          "max": 5.8,
+          "avg": 5.8
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 16,
+          "max": 31,
+          "avg": 22.0
+        },
+        "humidity": {
+          "min": 55,
+          "max": 94,
+          "avg": 74.25
+        },
+        "rain_probability": {
+          "min": 2,
+          "max": 6,
+          "avg": 4.2
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 38.0,
+          "max": 53.0,
+          "avg": 45.17
+        },
+        "wind_mph": {
+          "min": 3.5,
+          "max": 9.2,
+          "avg": 6.0
+        },
+        "wind_gust_mph": {
+          "min": 8.1,
+          "max": 18.4,
+          "avg": 12.92
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 11,
+          "max": 21,
+          "avg": 16.5
+        },
+        "humidity": {
+          "min": 44,
+          "max": 60,
+          "avg": 49.33
+        },
+        "rain_probability": {
+          "min": 1,
+          "max": 1,
+          "avg": 1.0
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 47.0,
+          "max": 54.0,
+          "avg": 50.75
+        },
+        "wind_mph": {
+          "min": 11.5,
+          "max": 15.0,
+          "avg": 13.14
+        },
+        "wind_gust_mph": {
+          "min": 21.9,
+          "max": 27.6,
+          "avg": 25.1
         }
       }
     }
@@ -268,7 +355,7 @@
   "angler_analysis": {
     "quality_score": 5.0,
     "quality_label": "Fair",
-    "best_window": "day1 evening",
+    "best_window": "day2 morning",
     "water_temp_read": {
       "status": "unknown",
       "read": "Water temperature is unavailable.",
