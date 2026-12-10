@@ -21,121 +21,57 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 54.0,
-    "flow_cfs": 1530.0,
-    "gage_height_ft": 3.15,
-    "turbidity": 10.1,
-    "observed_at": "2026-12-08T20:15:00.000-05:00"
+    "water_temp_f": 54.7,
+    "flow_cfs": 844.0,
+    "gage_height_ft": 2.08,
+    "turbidity": 6.5,
+    "observed_at": "2026-12-09T08:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": null,
+    "pressure_inhg": 30.1,
     "air_temp": {
-      "current_f": 46,
-      "low_f": 43.0,
+      "current_f": 53,
+      "low_f": 38.0,
       "high_f": 53.0
     },
     "sky_cover": {
-      "min": 15,
-      "max": 94,
-      "avg": 64.93
+      "min": 2,
+      "max": 91,
+      "avg": 41.8
     },
     "humidity": {
-      "min": 59,
-      "max": 94,
-      "avg": 81.1
+      "min": 53,
+      "max": 98,
+      "avg": 76.7
     },
     "rain": {
-      "max_probability_percent": 69,
-      "expected_inches": 0.04
+      "max_probability_percent": 74,
+      "expected_inches": 0.01
     },
     "wind": {
-      "avg_mph": 8.9,
-      "max_gust_mph": 26.5,
-      "predominant_direction": "NE"
+      "avg_mph": 11.3,
+      "max_gust_mph": 27.6,
+      "predominant_direction": ""
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "morning": {
         "sky_cover": {
-          "min": 72,
+          "min": 64,
           "max": 90,
-          "avg": 80.57
+          "avg": 82.83
         },
         "humidity": {
-          "min": 77,
-          "max": 81,
-          "avg": 78.83
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 44.0,
-          "max": 45.0,
-          "avg": 44.5
-        },
-        "wind_mph": {
-          "min": 2.3,
-          "max": 2.3,
-          "avg": 2.3
-        },
-        "wind_gust_mph": {
-          "min": 5.8,
-          "max": 5.8,
-          "avg": 5.8
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 89,
-          "max": 94,
-          "avg": 91.83
-        },
-        "humidity": {
-          "min": 82,
-          "max": 84,
-          "avg": 82.75
+          "min": 94,
+          "max": 97,
+          "avg": 95.5
         },
         "rain_probability": {
-          "min": 17,
-          "max": 60,
-          "avg": 38.67
-        },
-        "rain_inches": {
-          "min": 0.04,
-          "max": 0.04,
-          "avg": 0.04
-        },
-        "air_temp_f": {
-          "min": 44.0,
-          "max": 50.0,
-          "avg": 47.0
-        },
-        "wind_gust_mph": {
-          "min": 6.9,
-          "max": 6.9,
-          "avg": 6.9
-        }
-      },
-      "evening": {
-        "sky_cover": {
-          "min": 87,
-          "max": 92,
-          "avg": 89.6
-        },
-        "humidity": {
-          "min": 82,
-          "max": 87,
-          "avg": 83.8
-        },
-        "rain_probability": {
-          "min": 23,
-          "max": 69,
-          "avg": 35.8
+          "min": 0,
+          "max": 22,
+          "avg": 8.86
         },
         "rain_inches": {
           "min": 0.01,
@@ -143,76 +79,145 @@
           "avg": 0.01
         },
         "air_temp_f": {
-          "min": 52.0,
-          "max": 53.0,
-          "avg": 52.33
+          "min": 44.0,
+          "max": 49.0,
+          "avg": 46.4
         },
         "wind_mph": {
-          "min": 1.2,
-          "max": 1.2,
-          "avg": 1.2
+          "min": 2.3,
+          "max": 6.9,
+          "avg": 4.62
         },
         "wind_gust_mph": {
-          "min": 3.5,
-          "max": 5.8,
-          "avg": 4.63
+          "min": 5.8,
+          "max": 11.5,
+          "avg": 8.54
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 5,
+          "max": 50,
+          "avg": 17.5
+        },
+        "humidity": {
+          "min": 67,
+          "max": 98,
+          "avg": 85.4
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 43.0,
+          "max": 51.0,
+          "avg": 47.25
+        },
+        "wind_mph": {
+          "min": 8.1,
+          "max": 10.4,
+          "avg": 9.23
+        },
+        "wind_gust_mph": {
+          "min": 13.8,
+          "max": 18.4,
+          "avg": 15.83
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 2,
+          "max": 28,
+          "avg": 8.67
+        },
+        "humidity": {
+          "min": 58,
+          "max": 68,
+          "avg": 62.17
+        },
+        "rain_probability": {
+          "min": 1,
+          "max": 10,
+          "avg": 3.75
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 51.0,
+          "max": 53.0,
+          "avg": 52.0
+        },
+        "wind_mph": {
+          "min": 11.5,
+          "max": 18.4,
+          "avg": 14.28
+        },
+        "wind_gust_mph": {
+          "min": 19.6,
+          "max": 25.3,
+          "avg": 22.8
         }
       }
     },
     "day2": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "morning": {
         "sky_cover": {
-          "min": 53,
-          "max": 90,
-          "avg": 72.43
+          "min": 41,
+          "max": 67,
+          "avg": 55.33
         },
         "humidity": {
-          "min": 91,
-          "max": 94,
-          "avg": 92.5
+          "min": 80,
+          "max": 81,
+          "avg": 80.5
         },
         "rain_probability": {
-          "min": 7,
-          "max": 53,
-          "avg": 19.0
+          "min": 0,
+          "max": 7,
+          "avg": 3.5
         },
         "rain_inches": {
-          "min": 0.01,
-          "max": 0.01,
-          "avg": 0.01
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
         },
         "air_temp_f": {
-          "min": 45.0,
-          "max": 48.0,
-          "avg": 46.5
+          "min": 38.0,
+          "max": 42.0,
+          "avg": 40.0
         },
         "wind_mph": {
-          "min": 2.3,
-          "max": 5.8,
-          "avg": 4.05
+          "min": 17.3,
+          "max": 20.7,
+          "avg": 19.0
         },
         "wind_gust_mph": {
-          "min": 5.8,
-          "max": 11.5,
-          "avg": 8.65
+          "min": 24.2,
+          "max": 27.6,
+          "avg": 25.9
         }
       },
       "afternoon": {
         "sky_cover": {
-          "min": 23,
-          "max": 45,
-          "avg": 33.0
+          "min": 8,
+          "max": 35,
+          "avg": 18.5
         },
         "humidity": {
-          "min": 71,
-          "max": 94,
-          "avg": 86.33
+          "min": 64,
+          "max": 79,
+          "avg": 72.5
         },
         "rain_probability": {
-          "min": 5,
-          "max": 5,
-          "avg": 5.0
+          "min": 0,
+          "max": 0,
+          "avg": 0.0
         },
         "rain_inches": {
           "min": 0.0,
@@ -220,36 +225,31 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 44.0,
-          "max": 50.0,
-          "avg": 47.0
+          "min": 39.0,
+          "max": 44.0,
+          "avg": 41.5
         },
         "wind_mph": {
-          "min": 6.9,
-          "max": 11.5,
-          "avg": 8.93
+          "min": 11.5,
+          "max": 16.1,
+          "avg": 13.82
         },
         "wind_gust_mph": {
-          "min": 12.7,
-          "max": 18.4,
-          "avg": 15.44
+          "min": 19.6,
+          "max": 23.0,
+          "avg": 21.3
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 15,
-          "max": 28,
-          "avg": 22.0
+          "min": 5,
+          "max": 6,
+          "avg": 5.5
         },
         "humidity": {
-          "min": 59,
-          "max": 67,
-          "avg": 62.0
-        },
-        "rain_probability": {
-          "min": 3,
-          "max": 3,
-          "avg": 3.0
+          "min": 53,
+          "max": 59,
+          "avg": 55.75
         },
         "rain_inches": {
           "min": 0.0,
@@ -257,19 +257,19 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 49.0,
-          "max": 52.0,
-          "avg": 50.75
+          "min": 46.0,
+          "max": 48.0,
+          "avg": 47.0
         },
         "wind_mph": {
-          "min": 12.7,
-          "max": 18.4,
-          "avg": 15.55
+          "min": 8.1,
+          "max": 10.4,
+          "avg": 9.23
         },
         "wind_gust_mph": {
-          "min": 20.7,
-          "max": 26.5,
-          "avg": 23.94
+          "min": 13.8,
+          "max": 18.4,
+          "avg": 16.4
         }
       }
     }
@@ -345,7 +345,7 @@
   "angler_analysis": {
     "quality_score": 7.0,
     "quality_label": "Good",
-    "best_window": "day2 morning",
+    "best_window": "day1 morning",
     "water_temp_read": {
       "status": "ideal",
       "read": "Water temperature is in a favorable trout range.",
@@ -364,10 +364,16 @@
       "score_adjustment": 2.0
     },
     "light_pressure_read": {
-      "status": "unknown",
-      "read": "Light and pressure read is unavailable.",
-      "positioning": [],
-      "tactics": [],
+      "status": "neutral",
+      "read": "Light and pressure do not strongly push the outlook either way.",
+      "positioning": [
+        "runs",
+        "seams",
+        "structure"
+      ],
+      "tactics": [
+        "balanced nymph approach"
+      ],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -393,7 +399,8 @@
       "nymphs",
       "midges",
       "soft hackles",
-      "opportunistic streamers"
+      "opportunistic streamers",
+      "balanced nymph approach"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -408,7 +415,7 @@
     "caution_notes": [],
     "reasoning": [
       "Water temperature is in a favorable trout range.",
-      "Light and pressure read is unavailable.",
+      "Light and pressure do not strongly push the outlook either way.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
