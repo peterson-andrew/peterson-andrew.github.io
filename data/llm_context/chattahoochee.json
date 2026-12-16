@@ -21,89 +21,84 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 54.5,
-    "flow_cfs": 1850.0,
-    "gage_height_ft": 3.53,
-    "turbidity": 23.2,
-    "observed_at": "2026-12-15T06:15:00.000-05:00"
+    "water_temp_f": 52.2,
+    "flow_cfs": 982.0,
+    "gage_height_ft": 2.39,
+    "turbidity": 8.4,
+    "observed_at": "2026-12-16T00:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 29.78,
+    "pressure_inhg": null,
     "air_temp": {
-      "current_f": 41,
-      "low_f": 30.0,
-      "high_f": 44.0
+      "current_f": 35,
+      "low_f": 31.0,
+      "high_f": 48.0
     },
     "sky_cover": {
-      "min": 1,
-      "max": 82,
-      "avg": 23.44
+      "min": 0,
+      "max": 83,
+      "avg": 31.87
     },
     "humidity": {
-      "min": 45,
-      "max": 86,
-      "avg": 71.9
+      "min": 51,
+      "max": 93,
+      "avg": 76.79
     },
     "rain": {
-      "max_probability_percent": 13,
+      "max_probability_percent": 31,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 8.1,
-      "max_gust_mph": 25.3,
+      "avg_mph": 4.9,
+      "max_gust_mph": 18.4,
       "predominant_direction": "W"
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-15",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
+      "date": "2026-12-16",
+      "morning": {
         "sky_cover": {
-          "min": 38,
-          "max": 82,
-          "avg": 70.67
+          "min": 2,
+          "max": 10,
+          "avg": 7.0
         },
         "humidity": {
-          "min": 68,
-          "max": 78,
-          "avg": 73.5
+          "min": 81,
+          "max": 83,
+          "avg": 82.0
         },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
+        "rain_probability": {
+          "min": 0,
+          "max": 0,
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 38.0,
-          "max": 40.0,
-          "avg": 39.0
+          "min": 32.0,
+          "max": 34.0,
+          "avg": 33.0
         },
         "wind_mph": {
-          "min": 15.0,
-          "max": 16.1,
-          "avg": 15.73
+          "min": 11.5,
+          "max": 11.5,
+          "avg": 11.5
         },
         "wind_gust_mph": {
-          "min": 24.2,
-          "max": 25.3,
-          "avg": 24.57
+          "min": 18.4,
+          "max": 18.4,
+          "avg": 18.4
         }
-      }
-    },
-    "day2": {
-      "date": "2026-12-15",
-      "morning": {
+      },
+      "afternoon": {
         "sky_cover": {
-          "min": 10,
-          "max": 37,
-          "avg": 23.71
+          "min": 0,
+          "max": 1,
+          "avg": 0.67
         },
         "humidity": {
-          "min": 77,
-          "max": 82,
-          "avg": 79.5
+          "min": 54,
+          "max": 79,
+          "avg": 68.33
         },
         "rain_inches": {
           "min": 0.0,
@@ -112,30 +107,65 @@
         },
         "air_temp_f": {
           "min": 31.0,
-          "max": 35.0,
-          "avg": 33.0
+          "max": 41.0,
+          "avg": 35.8
         },
         "wind_mph": {
           "min": 9.2,
-          "max": 11.5,
-          "avg": 10.38
+          "max": 10.4,
+          "avg": 9.8
         },
         "wind_gust_mph": {
-          "min": 17.3,
+          "min": 16.1,
           "max": 17.3,
-          "avg": 17.3
+          "avg": 16.9
         }
       },
-      "afternoon": {
+      "evening": {
         "sky_cover": {
-          "min": 6,
-          "max": 11,
-          "avg": 8.17
+          "min": 0,
+          "max": 1,
+          "avg": 0.5
         },
         "humidity": {
           "min": 51,
-          "max": 83,
-          "avg": 68.2
+          "max": 64,
+          "avg": 54.8
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 42.0,
+          "max": 46.0,
+          "avg": 43.8
+        },
+        "wind_mph": {
+          "min": 2.3,
+          "max": 8.1,
+          "avg": 5.32
+        },
+        "wind_gust_mph": {
+          "min": 5.8,
+          "max": 16.1,
+          "avg": 11.06
+        }
+      }
+    },
+    "day2": {
+      "date": "2026-12-16",
+      "morning": {
+        "sky_cover": {
+          "min": 1,
+          "max": 6,
+          "avg": 2.5
+        },
+        "humidity": {
+          "min": 83,
+          "max": 90,
+          "avg": 87.0
         },
         "rain_inches": {
           "min": 0.0,
@@ -144,30 +174,35 @@
         },
         "air_temp_f": {
           "min": 32.0,
-          "max": 40.0,
-          "avg": 36.25
+          "max": 34.0,
+          "avg": 33.0
         },
         "wind_mph": {
-          "min": 9.2,
-          "max": 9.2,
-          "avg": 9.2
+          "min": 1.2,
+          "max": 3.5,
+          "avg": 2.33
         },
         "wind_gust_mph": {
-          "min": 16.1,
-          "max": 16.1,
-          "avg": 16.1
+          "min": 3.5,
+          "max": 6.9,
+          "avg": 5.2
         }
       },
-      "evening": {
+      "afternoon": {
         "sky_cover": {
-          "min": 1,
-          "max": 5,
-          "avg": 2.5
+          "min": 12,
+          "max": 63,
+          "avg": 41.83
         },
         "humidity": {
-          "min": 45,
-          "max": 57,
-          "avg": 48.4
+          "min": 72,
+          "max": 91,
+          "avg": 82.5
+        },
+        "rain_probability": {
+          "min": 0,
+          "max": 8,
+          "avg": 2.83
         },
         "rain_inches": {
           "min": 0.0,
@@ -175,19 +210,56 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 41.0,
-          "max": 44.0,
-          "avg": 42.5
+          "min": 35.0,
+          "max": 43.0,
+          "avg": 39.0
         },
         "wind_mph": {
-          "min": 2.3,
-          "max": 8.1,
-          "avg": 5.54
+          "min": 4.6,
+          "max": 6.9,
+          "avg": 5.77
         },
         "wind_gust_mph": {
-          "min": 5.8,
-          "max": 15.0,
-          "avg": 10.84
+          "min": 8.1,
+          "max": 13.8,
+          "avg": 11.53
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 65,
+          "max": 83,
+          "avg": 74.83
+        },
+        "humidity": {
+          "min": 69,
+          "max": 76,
+          "avg": 71.2
+        },
+        "rain_probability": {
+          "min": 0,
+          "max": 31,
+          "avg": 11.2
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 44.0,
+          "max": 48.0,
+          "avg": 46.0
+        },
+        "wind_mph": {
+          "min": 3.5,
+          "max": 4.6,
+          "avg": 4.05
+        },
+        "wind_gust_mph": {
+          "min": 8.1,
+          "max": 11.5,
+          "avg": 10.0
         }
       }
     }
@@ -263,7 +335,7 @@
   "angler_analysis": {
     "quality_score": 7.0,
     "quality_label": "Good",
-    "best_window": "day1 morning",
+    "best_window": "day2 afternoon",
     "water_temp_read": {
       "status": "ideal",
       "read": "Water temperature is in a favorable trout range.",
@@ -282,16 +354,10 @@
       "score_adjustment": 2.0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
-      "positioning": [
-        "runs",
-        "seams",
-        "structure"
-      ],
-      "tactics": [
-        "balanced nymph approach"
-      ],
+      "status": "unknown",
+      "read": "Light and pressure read is unavailable.",
+      "positioning": [],
+      "tactics": [],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -317,8 +383,7 @@
       "nymphs",
       "midges",
       "soft hackles",
-      "opportunistic streamers",
-      "balanced nymph approach"
+      "opportunistic streamers"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -333,7 +398,7 @@
     "caution_notes": [],
     "reasoning": [
       "Water temperature is in a favorable trout range.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "Light and pressure read is unavailable.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
