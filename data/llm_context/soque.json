@@ -22,95 +22,43 @@
   "usgs_summary": {
     "site_name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
     "water_temp_f": null,
-    "flow_cfs": 212.0,
-    "gage_height_ft": 4.55,
+    "flow_cfs": 200.0,
+    "gage_height_ft": 4.48,
     "turbidity": null,
-    "observed_at": "2026-12-17T06:00:00.000-05:00"
+    "observed_at": "2026-12-17T12:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.26,
+    "pressure_inhg": null,
     "air_temp": {
-      "current_f": 24,
-      "low_f": 25.0,
+      "current_f": 39,
+      "low_f": 26.0,
       "high_f": 51.0
     },
     "sky_cover": {
       "min": 0,
       "max": 93,
-      "avg": 35.65
+      "avg": 34.75
     },
     "humidity": {
       "min": 48,
       "max": 100,
-      "avg": 76.48
+      "avg": 76.11
     },
     "rain": {
       "max_probability_percent": 57,
       "expected_inches": 0.02
     },
     "wind": {
-      "avg_mph": 1.7,
-      "max_gust_mph": 8.1,
-      "predominant_direction": ""
+      "avg_mph": 1.5,
+      "max_gust_mph": 6.9,
+      "predominant_direction": "ESE"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-17",
-      "morning": {
-        "sky_cover": {
-          "min": 1,
-          "max": 1,
-          "avg": 1.0
-        },
-        "humidity": {
-          "min": 85,
-          "max": 85,
-          "avg": 85.0
-        },
-        "air_temp_f": {
-          "min": 25.0,
-          "max": 25.0,
-          "avg": 25.0
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 5,
-          "max": 88,
-          "avg": 59.17
-        },
-        "humidity": {
-          "min": 66,
-          "max": 84,
-          "avg": 74.75
-        },
-        "rain_probability": {
-          "min": 14,
-          "max": 38,
-          "avg": 26.0
-        },
-        "rain_inches": {
-          "min": 0.01,
-          "max": 0.01,
-          "avg": 0.01
-        },
-        "air_temp_f": {
-          "min": 26.0,
-          "max": 39.0,
-          "avg": 34.2
-        },
-        "wind_mph": {
-          "min": 1.2,
-          "max": 3.5,
-          "avg": 2.33
-        },
-        "wind_gust_mph": {
-          "min": 4.6,
-          "max": 8.1,
-          "avg": 6.35
-        }
-      },
+      "morning": {},
+      "afternoon": {},
       "evening": {
         "sky_cover": {
           "min": 71,
@@ -123,9 +71,9 @@
           "avg": 73.4
         },
         "rain_probability": {
-          "min": 0,
+          "min": 1,
           "max": 57,
-          "avg": 23.67
+          "avg": 24.17
         },
         "rain_inches": {
           "min": 0.02,
@@ -315,7 +263,7 @@
   "angler_analysis": {
     "quality_score": 5.0,
     "quality_label": "Fair",
-    "best_window": "day1 afternoon",
+    "best_window": "day1 morning",
     "water_temp_read": {
       "status": "unknown",
       "read": "Water temperature is unavailable.",
@@ -324,16 +272,10 @@
       "score_adjustment": 0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
-      "positioning": [
-        "runs",
-        "seams",
-        "structure"
-      ],
-      "tactics": [
-        "balanced nymph approach"
-      ],
+      "status": "unknown",
+      "read": "Light and pressure read is unavailable.",
+      "positioning": [],
+      "tactics": [],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -349,20 +291,14 @@
     },
     "expected_trout_behavior": "Expect trout to favor the most comfortable feeding lanes while staying close to cover when light is high.",
     "presentation_style": "Prioritize clean drifts, smaller natural patterns, and stocked-trout attractors where appropriate.",
-    "likely_trout_positioning": [
-      "runs",
-      "seams",
-      "structure"
-    ],
-    "recommended_tactics": [
-      "balanced nymph approach"
-    ],
+    "likely_trout_positioning": [],
+    "recommended_tactics": [],
     "recommended_fly_keys": [],
     "fly_reasoning": {},
     "caution_notes": [],
     "reasoning": [
       "Water temperature is unavailable.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "Light and pressure read is unavailable.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
