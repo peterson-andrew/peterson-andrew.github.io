@@ -28,30 +28,30 @@
     "observed_at": "2026-12-18T13:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.05,
+    "pressure_inhg": null,
     "air_temp": {
-      "current_f": 42,
+      "current_f": 34,
       "low_f": 28.0,
       "high_f": 54.0
     },
     "sky_cover": {
       "min": 0,
       "max": 84,
-      "avg": 18.73
+      "avg": 17.48
     },
     "humidity": {
       "min": 42,
       "max": 100,
-      "avg": 74.35
+      "avg": 72.8
     },
     "rain": {
       "max_probability_percent": null,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 3.3,
+      "avg_mph": 3.2,
       "max_gust_mph": 13.8,
-      "predominant_direction": "W"
+      "predominant_direction": "NW"
     }
   },
   "forecast_breakdown": {
@@ -332,16 +332,10 @@
       "score_adjustment": -1.0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
-      "positioning": [
-        "runs",
-        "seams",
-        "structure"
-      ],
-      "tactics": [
-        "balanced nymph approach"
-      ],
+      "status": "unknown",
+      "read": "Light and pressure read is unavailable.",
+      "positioning": [],
+      "tactics": [],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -360,16 +354,12 @@
     "likely_trout_positioning": [
       "deep pools",
       "slow seams",
-      "softer edges",
-      "runs",
-      "seams",
-      "structure"
+      "softer edges"
     ],
     "recommended_tactics": [
       "slow presentations",
       "small midges",
-      "dead drifts",
-      "balanced nymph approach"
+      "dead drifts"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -384,7 +374,7 @@
     "caution_notes": [],
     "reasoning": [
       "Cold water should slow trout down and push them toward deeper, softer holding water.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "Light and pressure read is unavailable.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
