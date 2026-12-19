@@ -22,93 +22,62 @@
   "usgs_summary": {
     "site_name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
     "water_temp_f": null,
-    "flow_cfs": 180.0,
-    "gage_height_ft": 4.36,
+    "flow_cfs": 171.0,
+    "gage_height_ft": 4.3,
     "turbidity": null,
-    "observed_at": "2026-12-18T13:00:00.000-05:00"
+    "observed_at": "2026-12-19T09:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 29.96,
+    "pressure_inhg": 30.05,
     "air_temp": {
-      "current_f": 28,
+      "current_f": 41,
       "low_f": 25.0,
       "high_f": 55.0
     },
     "sky_cover": {
       "min": 0,
-      "max": 53,
-      "avg": 6.0
+      "max": 9,
+      "avg": 3.16
     },
     "humidity": {
       "min": 32,
-      "max": 98,
-      "avg": 64.83
+      "max": 89,
+      "avg": 63.09
     },
     "rain": {
-      "max_probability_percent": 0,
+      "max_probability_percent": null,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 3.9,
+      "avg_mph": 3.7,
       "max_gust_mph": 13.8,
-      "predominant_direction": "NNW"
+      "predominant_direction": "N"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-19",
-      "morning": {
+      "morning": {},
+      "afternoon": {
         "sky_cover": {
-          "min": 28,
-          "max": 53,
-          "avg": 40.5
+          "min": 1,
+          "max": 1,
+          "avg": 1.0
         },
         "humidity": {
-          "min": 98,
-          "max": 98,
-          "avg": 98.0
+          "min": 44,
+          "max": 44,
+          "avg": 44.0
         },
-        "rain_probability": {
-          "min": 0,
-          "max": 0,
-          "avg": 0.0
+        "air_temp_f": {
+          "min": 45.0,
+          "max": 45.0,
+          "avg": 45.0
         },
         "wind_mph": {
           "min": 3.5,
           "max": 3.5,
           "avg": 3.5
-        },
-        "wind_gust_mph": {
-          "min": 8.1,
-          "max": 9.2,
-          "avg": 8.65
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 1,
-          "max": 23,
-          "avg": 9.83
-        },
-        "humidity": {
-          "min": 44,
-          "max": 96,
-          "avg": 74.5
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 32.0,
-          "max": 45.0,
-          "avg": 38.75
-        },
-        "wind_mph": {
-          "min": 3.5,
-          "max": 4.6,
-          "avg": 4.05
         },
         "wind_gust_mph": {
           "min": 8.1,
@@ -120,7 +89,7 @@
         "sky_cover": {
           "min": 0,
           "max": 1,
-          "avg": 0.67
+          "avg": 0.5
         },
         "humidity": {
           "min": 32,

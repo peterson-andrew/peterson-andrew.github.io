@@ -21,89 +21,53 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 50.2,
-    "flow_cfs": 1650.0,
-    "gage_height_ft": 3.16,
-    "turbidity": 6.6,
-    "observed_at": "2026-12-18T13:15:00.000-05:00"
+    "water_temp_f": 50.9,
+    "flow_cfs": 753.0,
+    "gage_height_ft": 1.88,
+    "turbidity": 3.3,
+    "observed_at": "2026-12-19T09:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 29.96,
+    "pressure_inhg": 30.09,
     "air_temp": {
-      "current_f": 34,
+      "current_f": 39,
       "low_f": 32.0,
       "high_f": 53.0
     },
     "sky_cover": {
       "min": 0,
-      "max": 13,
-      "avg": 3.18
+      "max": 12,
+      "avg": 4.13
     },
     "humidity": {
       "min": 42,
-      "max": 87,
-      "avg": 65.75
+      "max": 82,
+      "avg": 64.85
     },
     "rain": {
       "max_probability_percent": null,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 5.1,
+      "avg_mph": 4.9,
       "max_gust_mph": 15.0,
-      "predominant_direction": "W"
+      "predominant_direction": "NW"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-19",
-      "morning": {
-        "sky_cover": {
-          "min": 3,
-          "max": 13,
-          "avg": 8.0
-        },
-        "humidity": {
-          "min": 87,
-          "max": 87,
-          "avg": 87.0
-        },
-        "air_temp_f": {
-          "min": 33.0,
-          "max": 33.0,
-          "avg": 33.0
-        },
-        "wind_mph": {
-          "min": 5.8,
-          "max": 8.1,
-          "avg": 6.95
-        },
-        "wind_gust_mph": {
-          "min": 11.5,
-          "max": 13.8,
-          "avg": 12.65
-        }
-      },
+      "morning": {},
       "afternoon": {
-        "sky_cover": {
-          "min": 1,
-          "max": 1,
-          "avg": 1.0
-        },
         "humidity": {
           "min": 54,
-          "max": 85,
-          "avg": 71.4
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
+          "max": 54,
+          "avg": 54.0
         },
         "air_temp_f": {
-          "min": 32.0,
+          "min": 42.0,
           "max": 42.0,
-          "avg": 36.4
+          "avg": 42.0
         },
         "wind_mph": {
           "min": 6.9,
@@ -112,8 +76,8 @@
         },
         "wind_gust_mph": {
           "min": 12.7,
-          "max": 15.0,
-          "avg": 13.83
+          "max": 12.7,
+          "avg": 12.7
         }
       },
       "evening": {
@@ -310,7 +274,7 @@
   "angler_analysis": {
     "quality_score": 7.0,
     "quality_label": "Good",
-    "best_window": "day2 morning",
+    "best_window": "day1 morning",
     "water_temp_read": {
       "status": "ideal",
       "read": "Water temperature is in a favorable trout range.",

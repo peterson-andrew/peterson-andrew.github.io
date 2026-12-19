@@ -21,28 +21,28 @@
   },
   "usgs_summary": {
     "site_name": "ETOWAH RIVER AT GA 9, NEAR DAWSONVILLE, GA",
-    "water_temp_f": 42.3,
-    "flow_cfs": 185.0,
-    "gage_height_ft": 4.37,
-    "turbidity": 8.1,
-    "observed_at": "2026-12-18T13:00:00.000-05:00"
+    "water_temp_f": 40.6,
+    "flow_cfs": 167.0,
+    "gage_height_ft": 4.27,
+    "turbidity": 8.0,
+    "observed_at": "2026-12-19T09:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.0,
+    "pressure_inhg": 30.1,
     "air_temp": {
-      "current_f": 30,
+      "current_f": 39,
       "low_f": 28.0,
       "high_f": 53.0
     },
     "sky_cover": {
       "min": 0,
-      "max": 13,
-      "avg": 3.45
+      "max": 10,
+      "avg": 3.67
     },
     "humidity": {
       "min": 38,
-      "max": 90,
-      "avg": 67.11
+      "max": 84,
+      "avg": 65.48
     },
     "rain": {
       "max_probability_percent": null,
@@ -51,59 +51,23 @@
     "wind": {
       "avg_mph": 3.3,
       "max_gust_mph": 13.8,
-      "predominant_direction": "NW"
+      "predominant_direction": "N"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-19",
-      "morning": {
-        "sky_cover": {
-          "min": 9,
-          "max": 13,
-          "avg": 11.0
-        },
-        "humidity": {
-          "min": 89,
-          "max": 90,
-          "avg": 89.5
-        },
-        "air_temp_f": {
-          "min": 29.0,
-          "max": 29.0,
-          "avg": 29.0
-        },
-        "wind_mph": {
-          "min": 5.8,
-          "max": 5.8,
-          "avg": 5.8
-        },
-        "wind_gust_mph": {
-          "min": 11.5,
-          "max": 12.7,
-          "avg": 12.1
-        }
-      },
+      "morning": {},
       "afternoon": {
-        "sky_cover": {
-          "min": 1,
-          "max": 6,
-          "avg": 3.67
-        },
         "humidity": {
           "min": 48,
-          "max": 86,
-          "avg": 71.33
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
+          "max": 48,
+          "avg": 48.0
         },
         "air_temp_f": {
-          "min": 30.0,
+          "min": 43.0,
           "max": 43.0,
-          "avg": 36.75
+          "avg": 43.0
         }
       },
       "evening": {
@@ -298,9 +262,9 @@
     "Use SEO-friendly language like fishing report, trout fishing, stocked, hatches, and recommended flies."
   ],
   "angler_analysis": {
-    "quality_score": 4.0,
-    "quality_label": "Fair",
-    "best_window": "day2 morning",
+    "quality_score": 3.0,
+    "quality_label": "Tough",
+    "best_window": "day1 morning",
     "water_temp_read": {
       "status": "cold",
       "read": "Cold water should slow trout down and push them toward deeper, softer holding water.",
@@ -317,17 +281,20 @@
       "score_adjustment": -1.0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
+      "status": "bright_high_pressure",
+      "read": "High pressure and low cloud cover make this fishable but technical.",
       "positioning": [
-        "runs",
-        "seams",
+        "shade",
+        "deeper runs",
+        "undercut banks",
         "structure"
       ],
       "tactics": [
-        "balanced nymph approach"
+        "smaller natural flies",
+        "careful drifts",
+        "less aggressive presentations"
       ],
-      "score_adjustment": 0.0
+      "score_adjustment": -1.0
     },
     "pressure_trend_read": {
       "status": "unknown",
@@ -346,15 +313,18 @@
       "deep pools",
       "slow seams",
       "softer edges",
-      "runs",
-      "seams",
+      "shade",
+      "deeper runs",
+      "undercut banks",
       "structure"
     ],
     "recommended_tactics": [
       "slow presentations",
       "small midges",
       "dead drifts",
-      "balanced nymph approach"
+      "smaller natural flies",
+      "careful drifts",
+      "less aggressive presentations"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -366,10 +336,12 @@
       "pheasant_tail": "A reliable natural nymph when trout are feeding but cautious.",
       "haresear": "General-purpose natural nymph for seams and runs."
     },
-    "caution_notes": [],
+    "caution_notes": [
+      "Bright/high-pressure conditions may make fish cover-oriented and less forgiving."
+    ],
     "reasoning": [
       "Cold water should slow trout down and push them toward deeper, softer holding water.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "High pressure and low cloud cover make this fishable but technical.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
