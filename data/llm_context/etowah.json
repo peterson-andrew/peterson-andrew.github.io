@@ -28,82 +28,56 @@
     "observed_at": "2026-12-20T00:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.14,
+    "pressure_inhg": 30.2,
     "air_temp": {
-      "current_f": 26,
-      "low_f": 27.0,
+      "current_f": 43,
+      "low_f": 33.0,
       "high_f": 60.0
     },
     "sky_cover": {
       "min": 0,
-      "max": 13,
-      "avg": 4.08
+      "max": 30,
+      "avg": 7.7
     },
     "humidity": {
       "min": 38,
-      "max": 85,
-      "avg": 65.07
+      "max": 87,
+      "avg": 66.77
     },
     "rain": {
       "max_probability_percent": 1,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 3.0,
-      "max_gust_mph": 11.5,
+      "avg_mph": 3.5,
+      "max_gust_mph": 12.7,
       "predominant_direction": ""
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-20",
-      "morning": {
-        "humidity": {
-          "min": 79,
-          "max": 79,
-          "avg": 79.0
-        },
-        "wind_mph": {
-          "min": 1.2,
-          "max": 1.2,
-          "avg": 1.2
-        },
-        "wind_gust_mph": {
-          "min": 4.6,
-          "max": 4.6,
-          "avg": 4.6
-        }
-      },
+      "morning": {},
       "afternoon": {
-        "sky_cover": {
-          "min": 0,
-          "max": 2,
-          "avg": 1.0
-        },
         "humidity": {
           "min": 41,
-          "max": 77,
-          "avg": 59.2
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
+          "max": 41,
+          "avg": 41.0
         },
         "air_temp_f": {
-          "min": 27.0,
+          "min": 49.0,
           "max": 49.0,
-          "avg": 37.8
+          "avg": 49.0
         },
         "wind_mph": {
-          "min": 2.3,
+          "min": 3.5,
           "max": 3.5,
-          "avg": 2.9
+          "avg": 3.5
         },
         "wind_gust_mph": {
-          "min": 5.8,
+          "min": 8.1,
           "max": 8.1,
-          "avg": 6.95
+          "avg": 8.1
         }
       },
       "evening": {
