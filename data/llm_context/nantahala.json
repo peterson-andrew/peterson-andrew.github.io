@@ -23,86 +23,50 @@
   "weather_summary": {
     "pressure_inhg": null,
     "air_temp": {
-      "current_f": 42,
-      "low_f": 31.0,
+      "current_f": 45,
+      "low_f": 32.0,
       "high_f": 56.0
     },
     "sky_cover": {
       "min": 0,
-      "max": 15,
-      "avg": 3.58
+      "max": 61,
+      "avg": 8.09
     },
     "humidity": {
-      "min": 40,
-      "max": 74,
-      "avg": 61.71
+      "min": 47,
+      "max": 76,
+      "avg": 64.29
     },
     "rain": {
-      "max_probability_percent": 1,
+      "max_probability_percent": 13,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 1.4,
-      "max_gust_mph": 12.7,
-      "predominant_direction": ""
+      "avg_mph": 2.1,
+      "max_gust_mph": 20.7,
+      "predominant_direction": "SW"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-20",
       "morning": {},
-      "afternoon": {
+      "afternoon": {},
+      "evening": {
         "humidity": {
-          "min": 43,
-          "max": 43,
-          "avg": 43.0
+          "min": 66,
+          "max": 66,
+          "avg": 66.0
         },
         "air_temp_f": {
-          "min": 45.0,
-          "max": 45.0,
-          "avg": 45.0
-        },
-        "wind_mph": {
-          "min": 1.2,
-          "max": 1.2,
-          "avg": 1.2
+          "min": 40.0,
+          "max": 40.0,
+          "avg": 40.0
         },
         "wind_gust_mph": {
           "min": 6.9,
           "max": 6.9,
           "avg": 6.9
-        }
-      },
-      "evening": {
-        "sky_cover": {
-          "min": 0,
-          "max": 1,
-          "avg": 0.5
-        },
-        "humidity": {
-          "min": 40,
-          "max": 65,
-          "avg": 48.17
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 38.0,
-          "max": 49.0,
-          "avg": 45.67
-        },
-        "wind_mph": {
-          "min": 1.2,
-          "max": 2.3,
-          "avg": 1.75
-        },
-        "wind_gust_mph": {
-          "min": 6.9,
-          "max": 10.4,
-          "avg": 8.54
         }
       }
     },
@@ -110,14 +74,14 @@
       "date": "2026-12-20",
       "morning": {
         "sky_cover": {
-          "min": 2,
-          "max": 7,
-          "avg": 4.6
+          "min": 1,
+          "max": 4,
+          "avg": 2.2
         },
         "humidity": {
-          "min": 65,
-          "max": 72,
-          "avg": 69.0
+          "min": 67,
+          "max": 74,
+          "avg": 70.6
         },
         "rain_inches": {
           "min": 0.0,
@@ -125,9 +89,9 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 31.0,
-          "max": 32.0,
-          "avg": 31.5
+          "min": 32.0,
+          "max": 33.0,
+          "avg": 32.5
         },
         "wind_mph": {
           "min": 0.0,
@@ -135,21 +99,21 @@
           "avg": 0.6
         },
         "wind_gust_mph": {
-          "min": 5.8,
+          "min": 4.6,
           "max": 5.8,
-          "avg": 5.8
+          "avg": 5.2
         }
       },
       "afternoon": {
         "sky_cover": {
-          "min": 1,
-          "max": 3,
-          "avg": 2.17
+          "min": 0,
+          "max": 2,
+          "avg": 1.25
         },
         "humidity": {
-          "min": 48,
-          "max": 73,
-          "avg": 63.17
+          "min": 51,
+          "max": 74,
+          "avg": 65.0
         },
         "rain_inches": {
           "min": 0.0,
@@ -159,24 +123,29 @@
         "air_temp_f": {
           "min": 35.0,
           "max": 51.0,
-          "avg": 42.75
+          "avg": 43.25
+        },
+        "wind_mph": {
+          "min": 0.0,
+          "max": 1.2,
+          "avg": 0.6
         },
         "wind_gust_mph": {
           "min": 4.6,
           "max": 5.8,
-          "avg": 5.0
+          "avg": 5.2
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 1,
-          "max": 3,
-          "avg": 1.75
+          "min": 0,
+          "max": 2,
+          "avg": 0.67
         },
         "humidity": {
-          "min": 45,
-          "max": 61,
-          "avg": 53.5
+          "min": 48,
+          "max": 63,
+          "avg": 54.2
         },
         "rain_inches": {
           "min": 0.0,
