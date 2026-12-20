@@ -21,64 +21,42 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 50.7,
-    "flow_cfs": 1570.0,
-    "gage_height_ft": 3.05,
-    "turbidity": 6.2,
-    "observed_at": "2026-12-19T13:15:00.000-05:00"
+    "water_temp_f": 50.5,
+    "flow_cfs": 1420.0,
+    "gage_height_ft": 3.01,
+    "turbidity": 8.6,
+    "observed_at": "2026-12-19T19:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.05,
+    "pressure_inhg": 30.08,
     "air_temp": {
-      "current_f": 44,
+      "current_f": 35,
       "low_f": 31.0,
       "high_f": 58.0
     },
     "sky_cover": {
       "min": 0,
       "max": 20,
-      "avg": 6.79
+      "avg": 6.88
     },
     "humidity": {
       "min": 44,
       "max": 90,
-      "avg": 72.36
+      "avg": 71.92
     },
     "rain": {
       "max_probability_percent": null,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 4.0,
-      "max_gust_mph": 12.7,
-      "predominant_direction": "NW"
+      "avg_mph": 3.2,
+      "max_gust_mph": 11.5,
+      "predominant_direction": "W"
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-19",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
-        "humidity": {
-          "min": 62,
-          "max": 62,
-          "avg": 62.0
-        },
-        "air_temp_f": {
-          "min": 41.0,
-          "max": 41.0,
-          "avg": 41.0
-        },
-        "wind_gust_mph": {
-          "min": 12.7,
-          "max": 12.7,
-          "avg": 12.7
-        }
-      }
-    },
-    "day2": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "morning": {
         "sky_cover": {
           "min": 0,
@@ -168,6 +146,100 @@
           "min": 3.5,
           "max": 3.5,
           "avg": 3.5
+        },
+        "wind_gust_mph": {
+          "min": 6.9,
+          "max": 10.4,
+          "avg": 8.47
+        }
+      }
+    },
+    "day2": {
+      "date": "2026-12-20",
+      "morning": {
+        "sky_cover": {
+          "min": 1,
+          "max": 20,
+          "avg": 10.83
+        },
+        "humidity": {
+          "min": 84,
+          "max": 87,
+          "avg": 86.0
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 37.0,
+          "max": 38.0,
+          "avg": 37.5
+        },
+        "wind_mph": {
+          "min": 3.5,
+          "max": 5.8,
+          "avg": 4.63
+        },
+        "wind_gust_mph": {
+          "min": 8.1,
+          "max": 10.4,
+          "avg": 9.23
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 2,
+          "max": 9,
+          "avg": 5.8
+        },
+        "humidity": {
+          "min": 55,
+          "max": 86,
+          "avg": 71.8
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 40.0,
+          "max": 52.0,
+          "avg": 46.0
+        },
+        "wind_gust_mph": {
+          "min": 11.5,
+          "max": 11.5,
+          "avg": 11.5
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 7,
+          "max": 10,
+          "avg": 8.4
+        },
+        "humidity": {
+          "min": 46,
+          "max": 58,
+          "avg": 50.4
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 53.0,
+          "max": 58.0,
+          "avg": 55.8
+        },
+        "wind_mph": {
+          "min": 2.3,
+          "max": 4.6,
+          "avg": 3.47
         },
         "wind_gust_mph": {
           "min": 6.9,
