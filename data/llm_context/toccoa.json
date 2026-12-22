@@ -22,68 +22,41 @@
   "usgs_summary": {
     "site_name": "TOCCOA RIVER NEAR DIAL, GA",
     "water_temp_f": null,
-    "flow_cfs": 322.0,
-    "gage_height_ft": 1.52,
+    "flow_cfs": 319.0,
+    "gage_height_ft": 1.51,
     "turbidity": null,
-    "observed_at": "2026-12-21T12:30:00.000-05:00"
+    "observed_at": "2026-12-21T18:30:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.07,
+    "pressure_inhg": 30.12,
     "air_temp": {
-      "current_f": 58,
+      "current_f": 38,
       "low_f": 34.0,
-      "high_f": 62.0
+      "high_f": 64.0
     },
     "sky_cover": {
       "min": 1,
       "max": 98,
-      "avg": 41.56
+      "avg": 53.13
     },
     "humidity": {
       "min": 42,
       "max": 100,
-      "avg": 76.79
+      "avg": 81.42
     },
     "rain": {
       "max_probability_percent": 100,
       "expected_inches": 0.46
     },
     "wind": {
-      "avg_mph": 7.3,
+      "avg_mph": 8.1,
       "max_gust_mph": 31.1,
       "predominant_direction": ""
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-21",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
-        "humidity": {
-          "min": 46,
-          "max": 61,
-          "avg": 53.33
-        },
-        "air_temp_f": {
-          "min": 50.0,
-          "max": 54.0,
-          "avg": 52.0
-        },
-        "wind_mph": {
-          "min": 0.0,
-          "max": 1.2,
-          "avg": 0.6
-        },
-        "wind_gust_mph": {
-          "min": 3.5,
-          "max": 4.6,
-          "avg": 4.05
-        }
-      }
-    },
-    "day2": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "morning": {
         "sky_cover": {
           "min": 1,
@@ -183,6 +156,115 @@
           "min": 16.1,
           "max": 20.7,
           "avg": 18.12
+        }
+      }
+    },
+    "day2": {
+      "date": "2026-12-22",
+      "morning": {
+        "sky_cover": {
+          "min": 85,
+          "max": 97,
+          "avg": 93.0
+        },
+        "humidity": {
+          "min": 92,
+          "max": 99,
+          "avg": 96.67
+        },
+        "rain_probability": {
+          "min": 37,
+          "max": 99,
+          "avg": 76.14
+        },
+        "rain_inches": {
+          "min": 0.28,
+          "max": 0.28,
+          "avg": 0.28
+        },
+        "air_temp_f": {
+          "min": 51.0,
+          "max": 53.0,
+          "avg": 52.0
+        },
+        "wind_mph": {
+          "min": 10.4,
+          "max": 11.5,
+          "avg": 10.95
+        },
+        "wind_gust_mph": {
+          "min": 28.8,
+          "max": 31.1,
+          "avg": 29.92
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 95,
+          "max": 98,
+          "avg": 96.33
+        },
+        "humidity": {
+          "min": 100,
+          "max": 100,
+          "avg": 100.0
+        },
+        "rain_probability": {
+          "min": 100,
+          "max": 100,
+          "avg": 100.0
+        },
+        "rain_inches": {
+          "min": 0.46,
+          "max": 0.46,
+          "avg": 0.46
+        },
+        "air_temp_f": {
+          "min": 54.0,
+          "max": 58.0,
+          "avg": 56.0
+        },
+        "wind_mph": {
+          "min": 10.4,
+          "max": 11.5,
+          "avg": 10.77
+        },
+        "wind_gust_mph": {
+          "min": 23.0,
+          "max": 28.8,
+          "avg": 25.62
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 92,
+          "max": 94,
+          "avg": 93.2
+        },
+        "humidity": {
+          "min": 92,
+          "max": 98,
+          "avg": 94.5
+        },
+        "rain_probability": {
+          "min": 88,
+          "max": 88,
+          "avg": 88.0
+        },
+        "rain_inches": {
+          "min": 0.41,
+          "max": 0.41,
+          "avg": 0.41
+        },
+        "air_temp_f": {
+          "min": 59.0,
+          "max": 64.0,
+          "avg": 61.8
+        },
+        "wind_gust_mph": {
+          "min": 20.7,
+          "max": 24.2,
+          "avg": 22.18
         }
       }
     }
