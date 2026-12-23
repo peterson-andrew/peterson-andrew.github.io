@@ -21,79 +21,42 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 50.5,
-    "flow_cfs": 866.0,
-    "gage_height_ft": 2.08,
-    "turbidity": 3.0,
-    "observed_at": "2026-12-22T10:15:00.000-05:00"
+    "water_temp_f": 51.1,
+    "flow_cfs": 1150.0,
+    "gage_height_ft": 2.66,
+    "turbidity": 7.8,
+    "observed_at": "2026-12-22T19:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.05,
+    "pressure_inhg": 30.09,
     "air_temp": {
-      "current_f": 58,
-      "low_f": 39.0,
+      "current_f": 52,
+      "low_f": 34.0,
       "high_f": 64.0
     },
     "sky_cover": {
-      "min": 72,
+      "min": 31,
       "max": 94,
-      "avg": 88.39
+      "avg": 83.27
     },
     "humidity": {
-      "min": 56,
+      "min": 74,
       "max": 100,
-      "avg": 88.27
+      "avg": 90.23
     },
     "rain": {
       "max_probability_percent": 100,
       "expected_inches": 0.78
     },
     "wind": {
-      "avg_mph": 11.8,
-      "max_gust_mph": 23.0,
+      "avg_mph": 12.8,
+      "max_gust_mph": 24.2,
       "predominant_direction": "E"
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-22",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
-        "sky_cover": {
-          "min": 72,
-          "max": 82,
-          "avg": 77.0
-        },
-        "humidity": {
-          "min": 56,
-          "max": 60,
-          "avg": 58.0
-        },
-        "rain_probability": {
-          "min": 2,
-          "max": 10,
-          "avg": 6.0
-        },
-        "air_temp_f": {
-          "min": 57.0,
-          "max": 57.0,
-          "avg": 57.0
-        },
-        "wind_mph": {
-          "min": 9.2,
-          "max": 10.4,
-          "avg": 9.8
-        },
-        "wind_gust_mph": {
-          "min": 16.1,
-          "max": 18.4,
-          "avg": 17.25
-        }
-      }
-    },
-    "day2": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "morning": {
         "sky_cover": {
           "min": 91,
@@ -205,6 +168,115 @@
           "avg": 19.88
         }
       }
+    },
+    "day2": {
+      "date": "2026-12-23",
+      "morning": {
+        "sky_cover": {
+          "min": 89,
+          "max": 92,
+          "avg": 90.6
+        },
+        "humidity": {
+          "min": 91,
+          "max": 100,
+          "avg": 95.0
+        },
+        "rain_probability": {
+          "min": 10,
+          "max": 36,
+          "avg": 22.57
+        },
+        "rain_inches": {
+          "min": 0.02,
+          "max": 0.02,
+          "avg": 0.02
+        },
+        "air_temp_f": {
+          "min": 48.0,
+          "max": 62.0,
+          "avg": 55.0
+        },
+        "wind_mph": {
+          "min": 11.5,
+          "max": 15.0,
+          "avg": 13.07
+        },
+        "wind_gust_mph": {
+          "min": 17.3,
+          "max": 20.7,
+          "avg": 19.0
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 83,
+          "max": 87,
+          "avg": 84.75
+        },
+        "humidity": {
+          "min": 82,
+          "max": 99,
+          "avg": 86.17
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 41.0,
+          "max": 45.0,
+          "avg": 43.0
+        },
+        "wind_mph": {
+          "min": 13.8,
+          "max": 13.8,
+          "avg": 13.8
+        },
+        "wind_gust_mph": {
+          "min": 19.6,
+          "max": 23.0,
+          "avg": 21.3
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 66,
+          "max": 85,
+          "avg": 77.33
+        },
+        "humidity": {
+          "min": 75,
+          "max": 81,
+          "avg": 77.83
+        },
+        "rain_probability": {
+          "min": 40,
+          "max": 40,
+          "avg": 40.0
+        },
+        "rain_inches": {
+          "min": 0.01,
+          "max": 0.01,
+          "avg": 0.01
+        },
+        "air_temp_f": {
+          "min": 38.0,
+          "max": 40.0,
+          "avg": 39.0
+        },
+        "wind_mph": {
+          "min": 12.7,
+          "max": 15.0,
+          "avg": 13.83
+        },
+        "wind_gust_mph": {
+          "min": 21.9,
+          "max": 23.0,
+          "avg": 22.45
+        }
+      }
     }
   },
   "stocking": {
@@ -278,7 +350,7 @@
   "angler_analysis": {
     "quality_score": 8.0,
     "quality_label": "Very good",
-    "best_window": "day1 morning",
+    "best_window": "day2 morning",
     "water_temp_read": {
       "status": "ideal",
       "read": "Water temperature is in a favorable trout range.",
