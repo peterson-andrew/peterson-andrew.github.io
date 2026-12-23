@@ -22,95 +22,48 @@
   "usgs_summary": {
     "site_name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
     "water_temp_f": null,
-    "flow_cfs": 144.0,
-    "gage_height_ft": 4.11,
+    "flow_cfs": 234.0,
+    "gage_height_ft": 4.68,
     "turbidity": null,
-    "observed_at": "2026-12-23T02:00:00.000-05:00"
+    "observed_at": "2026-12-23T10:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": null,
+    "pressure_inhg": 29.8,
     "air_temp": {
-      "current_f": 48,
+      "current_f": 58,
       "low_f": 22.0,
       "high_f": 64.0
     },
     "sky_cover": {
-      "min": 13,
+      "min": 1,
       "max": 100,
-      "avg": 77.75
+      "avg": 64.54
     },
     "humidity": {
-      "min": 55,
+      "min": 35,
       "max": 100,
-      "avg": 77.76
+      "avg": 73.76
     },
     "rain": {
       "max_probability_percent": 100,
-      "expected_inches": 0.8
+      "expected_inches": 0.44
     },
     "wind": {
-      "avg_mph": 9.1,
+      "avg_mph": 9.6,
       "max_gust_mph": 27.6,
-      "predominant_direction": "E"
+      "predominant_direction": "ESE"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-23",
-      "morning": {
-        "sky_cover": {
-          "min": 99,
-          "max": 99,
-          "avg": 99.0
-        },
-        "rain_probability": {
-          "min": 98,
-          "max": 98,
-          "avg": 98.0
-        },
-        "air_temp_f": {
-          "min": 49.0,
-          "max": 49.0,
-          "avg": 49.0
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 91,
-          "max": 100,
-          "avg": 94.33
-        },
-        "rain_probability": {
-          "min": 57,
-          "max": 99,
-          "avg": 80.33
-        },
-        "rain_inches": {
-          "min": 0.8,
-          "max": 0.8,
-          "avg": 0.8
-        },
-        "air_temp_f": {
-          "min": 50.0,
-          "max": 58.0,
-          "avg": 53.5
-        },
-        "wind_mph": {
-          "min": 5.8,
-          "max": 6.9,
-          "avg": 6.35
-        },
-        "wind_gust_mph": {
-          "min": 13.8,
-          "max": 17.3,
-          "avg": 15.37
-        }
-      },
+      "morning": {},
+      "afternoon": {},
       "evening": {
         "sky_cover": {
           "min": 91,
           "max": 95,
-          "avg": 92.8
+          "avg": 92.75
         },
         "humidity": {
           "min": 89,
@@ -118,14 +71,9 @@
           "avg": 93.6
         },
         "rain_probability": {
-          "min": 49,
-          "max": 92,
-          "avg": 67.33
-        },
-        "rain_inches": {
-          "min": 0.4,
-          "max": 0.4,
-          "avg": 0.4
+          "min": 56,
+          "max": 82,
+          "avg": 68.0
         },
         "air_temp_f": {
           "min": 60.0,
@@ -328,8 +276,8 @@
     "Use SEO-friendly language like fishing report, trout fishing, stocked, hatches, and recommended flies."
   ],
   "angler_analysis": {
-    "quality_score": 5.0,
-    "quality_label": "Fair",
+    "quality_score": 6.0,
+    "quality_label": "Fair to good",
     "best_window": "day1 morning",
     "water_temp_read": {
       "status": "unknown",
@@ -339,11 +287,20 @@
       "score_adjustment": 0
     },
     "light_pressure_read": {
-      "status": "unknown",
-      "read": "Light and pressure read is unavailable.",
-      "positioning": [],
-      "tactics": [],
-      "score_adjustment": 0.0
+      "status": "cloudy",
+      "read": "Higher cloud cover should reduce overhead exposure and may improve fish confidence.",
+      "positioning": [
+        "runs",
+        "riffle edges",
+        "banks",
+        "feeding lanes"
+      ],
+      "tactics": [
+        "soft hackles",
+        "streamers",
+        "nymphs"
+      ],
+      "score_adjustment": 1.0
     },
     "pressure_trend_read": {
       "status": "unknown",
@@ -358,14 +315,29 @@
     },
     "expected_trout_behavior": "Expect trout to favor the most comfortable feeding lanes while staying close to cover when light is high.",
     "presentation_style": "Prioritize clean drifts, smaller natural patterns, and stocked-trout attractors where appropriate.",
-    "likely_trout_positioning": [],
-    "recommended_tactics": [],
-    "recommended_fly_keys": [],
-    "fly_reasoning": {},
+    "likely_trout_positioning": [
+      "runs",
+      "riffle edges",
+      "banks",
+      "feeding lanes"
+    ],
+    "recommended_tactics": [
+      "soft hackles",
+      "streamers",
+      "nymphs"
+    ],
+    "recommended_fly_keys": [
+      "woolly_bugger",
+      "duracell"
+    ],
+    "fly_reasoning": {
+      "woolly_bugger": "Useful if clouds, stain, or low light make fish more willing to chase.",
+      "duracell": "A strong attractor nymph when fish will move a little but are not fully aggressive."
+    },
     "caution_notes": [],
     "reasoning": [
       "Water temperature is unavailable.",
-      "Light and pressure read is unavailable.",
+      "Higher cloud cover should reduce overhead exposure and may improve fish confidence.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
