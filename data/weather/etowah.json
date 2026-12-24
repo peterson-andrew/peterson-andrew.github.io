@@ -1,22 +1,22 @@
 {
   "river_key": "etowah",
   "river_name": "Etowah River",
-  "generated_at_utc": "2026-12-23T23:52:38.491332+00:00",
+  "generated_at_utc": "2026-12-24T03:45:59.785989+00:00",
   "current": {
     "latitude": 34.4212,
     "longitude": -84.1191,
-    "forecast_time": "2026-12-23T18:00:00-05:00",
-    "air_temp_f": 63,
+    "forecast_time": "2026-12-23T22:00:00-05:00",
+    "air_temp_f": 62,
     "temperature_unit": "F",
     "wind_speed": "5 mph",
     "wind_direction": "SE",
-    "short_forecast": "Showers And Thunderstorms",
+    "short_forecast": "Rain Showers Likely",
     "pressure_station": "KCNI",
-    "pressure_mb": 1003.7,
-    "pressure_inhg": 29.64
+    "pressure_mb": null,
+    "pressure_inhg": null
   },
   "pressure_trend": {
-    "current_inhg": 29.64,
+    "current_inhg": null,
     "previous_inhg": null,
     "change_since_last_run": null,
     "trend": "unknown"
@@ -26,14 +26,6 @@
       "available": true,
       "unit": "wmoUnit:percent",
       "values": [
-        {
-          "time": "2026-12-24T01:00:00+00:00",
-          "value": 84
-        },
-        {
-          "time": "2026-12-24T02:00:00+00:00",
-          "value": 90
-        },
         {
           "time": "2026-12-24T04:00:00+00:00",
           "value": 93
@@ -149,26 +141,26 @@
         {
           "time": "2026-12-25T14:00:00+00:00",
           "value": 2
+        },
+        {
+          "time": "2026-12-26T01:00:00+00:00",
+          "value": 3
+        },
+        {
+          "time": "2026-12-26T03:00:00+00:00",
+          "value": 4
         }
       ],
       "summary": {
         "min": 2,
         "max": 93,
-        "avg": 53.0
+        "avg": 47.61
       }
     },
     "relativeHumidity": {
       "available": true,
       "unit": "wmoUnit:percent",
       "values": [
-        {
-          "time": "2026-12-24T00:00:00+00:00",
-          "value": 99
-        },
-        {
-          "time": "2026-12-24T01:00:00+00:00",
-          "value": 100
-        },
         {
           "time": "2026-12-24T06:00:00+00:00",
           "value": 99
@@ -316,34 +308,34 @@
         {
           "time": "2026-12-25T23:00:00+00:00",
           "value": 54
+        },
+        {
+          "time": "2026-12-26T00:00:00+00:00",
+          "value": 61
+        },
+        {
+          "time": "2026-12-26T01:00:00+00:00",
+          "value": 66
+        },
+        {
+          "time": "2026-12-26T02:00:00+00:00",
+          "value": 71
+        },
+        {
+          "time": "2026-12-26T03:00:00+00:00",
+          "value": 74
         }
       ],
       "summary": {
         "min": 41,
-        "max": 100,
-        "avg": 71.77
+        "max": 99,
+        "avg": 70.05
       }
     },
     "probabilityOfPrecipitation": {
       "available": true,
       "unit": "wmoUnit:percent",
       "values": [
-        {
-          "time": "2026-12-24T00:00:00+00:00",
-          "value": 93
-        },
-        {
-          "time": "2026-12-24T01:00:00+00:00",
-          "value": 82
-        },
-        {
-          "time": "2026-12-24T02:00:00+00:00",
-          "value": 72
-        },
-        {
-          "time": "2026-12-24T03:00:00+00:00",
-          "value": 64
-        },
         {
           "time": "2026-12-24T04:00:00+00:00",
           "value": 68
@@ -419,18 +411,14 @@
       ],
       "summary": {
         "min": 0,
-        "max": 93,
-        "avg": 22.64
+        "max": 68,
+        "avg": 10.39
       }
     },
     "quantitativePrecipitation": {
       "available": true,
       "unit": "wmoUnit:mm",
       "values": [
-        {
-          "time": "2026-12-24T00:00:00+00:00",
-          "value": 5.842
-        },
         {
           "time": "2026-12-24T06:00:00+00:00",
           "value": 0.254
@@ -458,22 +446,22 @@
         {
           "time": "2026-12-25T18:00:00+00:00",
           "value": 0
+        },
+        {
+          "time": "2026-12-26T00:00:00+00:00",
+          "value": 0
         }
       ],
       "summary": {
         "min": 0,
-        "max": 5.84,
-        "avg": 0.76
+        "max": 0.25,
+        "avg": 0.03
       }
     },
     "temperature": {
       "available": true,
       "unit": "wmoUnit:degC",
       "values": [
-        {
-          "time": "2026-12-24T00:00:00+00:00",
-          "value": 16.666666666666668
-        },
         {
           "time": "2026-12-24T05:00:00+00:00",
           "value": 16.11111111111111
@@ -609,12 +597,28 @@
         {
           "time": "2026-12-25T23:00:00+00:00",
           "value": 2.7777777777777777
+        },
+        {
+          "time": "2026-12-26T00:00:00+00:00",
+          "value": 1.6666666666666667
+        },
+        {
+          "time": "2026-12-26T01:00:00+00:00",
+          "value": 0.5555555555555556
+        },
+        {
+          "time": "2026-12-26T02:00:00+00:00",
+          "value": -0.5555555555555556
+        },
+        {
+          "time": "2026-12-26T03:00:00+00:00",
+          "value": -1.6666666666666667
         }
       ],
       "summary": {
         "min": -3.89,
-        "max": 16.67,
-        "avg": 3.83
+        "max": 16.11,
+        "avg": 3.08
       }
     },
     "dewpoint": {
@@ -744,26 +748,26 @@
         {
           "time": "2026-12-25T23:00:00+00:00",
           "value": -5.555555555555555
+        },
+        {
+          "time": "2026-12-26T00:00:00+00:00",
+          "value": -5
+        },
+        {
+          "time": "2026-12-26T02:00:00+00:00",
+          "value": -5.555555555555555
         }
       ],
       "summary": {
         "min": -8.33,
         "max": 16.11,
-        "avg": -0.66
+        "avg": -0.94
       }
     },
     "windSpeed": {
       "available": true,
       "unit": "wmoUnit:km_h-1",
       "values": [
-        {
-          "time": "2026-12-24T01:00:00+00:00",
-          "value": 9.26
-        },
-        {
-          "time": "2026-12-24T02:00:00+00:00",
-          "value": 11.112
-        },
         {
           "time": "2026-12-24T05:00:00+00:00",
           "value": 12.964
@@ -827,22 +831,26 @@
         {
           "time": "2026-12-25T23:00:00+00:00",
           "value": 7.408
+        },
+        {
+          "time": "2026-12-26T00:00:00+00:00",
+          "value": 5.556
+        },
+        {
+          "time": "2026-12-26T01:00:00+00:00",
+          "value": 3.704
         }
       ],
       "summary": {
-        "min": 7.41,
+        "min": 3.7,
         "max": 18.52,
-        "avg": 13.79
+        "avg": 13.17
       }
     },
     "windGust": {
       "available": true,
       "unit": "wmoUnit:km_h-1",
       "values": [
-        {
-          "time": "2026-12-24T00:00:00+00:00",
-          "value": 24.076
-        },
         {
           "time": "2026-12-24T04:00:00+00:00",
           "value": 25.928
@@ -926,26 +934,30 @@
         {
           "time": "2026-12-25T23:00:00+00:00",
           "value": 16.668
+        },
+        {
+          "time": "2026-12-26T00:00:00+00:00",
+          "value": 12.964
+        },
+        {
+          "time": "2026-12-26T01:00:00+00:00",
+          "value": 11.112
+        },
+        {
+          "time": "2026-12-26T02:00:00+00:00",
+          "value": 9.26
         }
       ],
       "summary": {
-        "min": 16.67,
+        "min": 9.26,
         "max": 35.19,
-        "avg": 29.38
+        "avg": 27.32
       }
     },
     "windDirection": {
       "available": true,
       "unit": "wmoUnit:degree_(angle)",
       "values": [
-        {
-          "time": "2026-12-24T00:00:00+00:00",
-          "value": 130
-        },
-        {
-          "time": "2026-12-24T02:00:00+00:00",
-          "value": 140
-        },
         {
           "time": "2026-12-24T04:00:00+00:00",
           "value": 190
@@ -993,12 +1005,16 @@
         {
           "time": "2026-12-25T23:00:00+00:00",
           "value": 270
+        },
+        {
+          "time": "2026-12-26T02:00:00+00:00",
+          "value": 280
         }
       ],
       "summary": {
-        "min": 130,
+        "min": 190,
         "max": 290,
-        "avg": 247.14
+        "avg": 266.92
       }
     }
   }
