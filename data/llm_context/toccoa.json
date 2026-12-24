@@ -22,78 +22,41 @@
   "usgs_summary": {
     "site_name": "TOCCOA RIVER NEAR DIAL, GA",
     "water_temp_f": null,
-    "flow_cfs": 416.0,
-    "gage_height_ft": 1.79,
+    "flow_cfs": 798.0,
+    "gage_height_ft": 2.59,
     "turbidity": null,
-    "observed_at": "2026-12-23T10:30:00.000-05:00"
+    "observed_at": "2026-12-23T19:30:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 29.76,
+    "pressure_inhg": null,
     "air_temp": {
-      "current_f": 60,
+      "current_f": 62,
       "low_f": 21.0,
-      "high_f": 64.0
+      "high_f": 61.0
     },
     "sky_cover": {
-      "min": 3,
-      "max": 94,
-      "avg": 58.61
+      "min": 1,
+      "max": 89,
+      "avg": 47.33
     },
     "humidity": {
-      "min": 43,
+      "min": 39,
       "max": 100,
-      "avg": 79.2
+      "avg": 70.22
     },
     "rain": {
-      "max_probability_percent": 93,
-      "expected_inches": 0.16
+      "max_probability_percent": 85,
+      "expected_inches": 0.01
     },
     "wind": {
-      "avg_mph": 6.0,
-      "max_gust_mph": 24.2,
+      "avg_mph": 5.7,
+      "max_gust_mph": 19.6,
       "predominant_direction": "S"
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2026-12-23",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
-        "sky_cover": {
-          "min": 91,
-          "max": 94,
-          "avg": 92.5
-        },
-        "humidity": {
-          "min": 90,
-          "max": 95,
-          "avg": 92.4
-        },
-        "rain_probability": {
-          "min": 27,
-          "max": 93,
-          "avg": 60.8
-        },
-        "air_temp_f": {
-          "min": 61.0,
-          "max": 64.0,
-          "avg": 62.75
-        },
-        "wind_mph": {
-          "min": 10.4,
-          "max": 11.5,
-          "avg": 10.95
-        },
-        "wind_gust_mph": {
-          "min": 19.6,
-          "max": 23.0,
-          "avg": 21.0
-        }
-      }
-    },
-    "day2": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "morning": {
         "sky_cover": {
           "min": 82,
@@ -121,21 +84,21 @@
           "avg": 49.83
         },
         "wind_mph": {
-          "min": 2.3,
+          "min": 3.5,
           "max": 4.6,
-          "avg": 3.47
+          "avg": 4.05
         },
         "wind_gust_mph": {
-          "min": 9.2,
-          "max": 17.3,
-          "avg": 13.66
+          "min": 10.4,
+          "max": 16.1,
+          "avg": 13.25
         }
       },
       "afternoon": {
         "sky_cover": {
           "min": 62,
           "max": 87,
-          "avg": 74.8
+          "avg": 76.67
         },
         "humidity": {
           "min": 73,
@@ -153,26 +116,26 @@
           "avg": 38.5
         },
         "wind_mph": {
-          "min": 3.5,
-          "max": 5.8,
-          "avg": 4.63
+          "min": 2.3,
+          "max": 8.1,
+          "avg": 5.54
         },
         "wind_gust_mph": {
           "min": 8.1,
-          "max": 12.7,
-          "avg": 10.68
+          "max": 13.8,
+          "avg": 11.25
         }
       },
       "evening": {
         "sky_cover": {
           "min": 38,
-          "max": 80,
+          "max": 79,
           "avg": 60.17
         },
         "humidity": {
-          "min": 55,
-          "max": 66,
-          "avg": 59.67
+          "min": 59,
+          "max": 68,
+          "avg": 62.67
         },
         "rain_probability": {
           "min": 1,
@@ -185,9 +148,49 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 36.0,
+          "min": 34.0,
           "max": 38.0,
-          "avg": 37.0
+          "avg": 36.0
+        },
+        "wind_mph": {
+          "min": 6.9,
+          "max": 8.1,
+          "avg": 7.3
+        },
+        "wind_gust_mph": {
+          "min": 12.7,
+          "max": 15.0,
+          "avg": 13.83
+        }
+      }
+    },
+    "day2": {
+      "date": "2026-12-24",
+      "morning": {
+        "sky_cover": {
+          "min": 16,
+          "max": 41,
+          "avg": 28.0
+        },
+        "humidity": {
+          "min": 79,
+          "max": 82,
+          "avg": 80.5
+        },
+        "rain_probability": {
+          "min": 0,
+          "max": 3,
+          "avg": 1.5
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 21.0,
+          "max": 25.0,
+          "avg": 23.0
         },
         "wind_mph": {
           "min": 5.8,
@@ -195,9 +198,73 @@
           "avg": 6.35
         },
         "wind_gust_mph": {
-          "min": 13.8,
-          "max": 15.0,
-          "avg": 14.4
+          "min": 18.4,
+          "max": 19.6,
+          "avg": 19.0
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 4,
+          "max": 9,
+          "avg": 6.0
+        },
+        "humidity": {
+          "min": 49,
+          "max": 81,
+          "avg": 67.83
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 23.0,
+          "max": 34.0,
+          "avg": 28.75
+        },
+        "wind_mph": {
+          "min": 4.6,
+          "max": 9.2,
+          "avg": 7.2
+        },
+        "wind_gust_mph": {
+          "min": 18.4,
+          "max": 19.6,
+          "avg": 18.8
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 1,
+          "max": 4,
+          "avg": 2.6
+        },
+        "humidity": {
+          "min": 39,
+          "max": 49,
+          "avg": 42.33
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 36.0,
+          "max": 39.0,
+          "avg": 37.6
+        },
+        "wind_mph": {
+          "min": 2.3,
+          "max": 8.1,
+          "avg": 5.54
+        },
+        "wind_gust_mph": {
+          "min": 6.9,
+          "max": 17.3,
+          "avg": 13.07
         }
       }
     }
@@ -273,7 +340,7 @@
   "angler_analysis": {
     "quality_score": 5.0,
     "quality_label": "Fair",
-    "best_window": "day2 evening",
+    "best_window": "day1 evening",
     "water_temp_read": {
       "status": "unknown",
       "read": "Water temperature is unavailable.",
@@ -282,16 +349,10 @@
       "score_adjustment": 0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
-      "positioning": [
-        "runs",
-        "seams",
-        "structure"
-      ],
-      "tactics": [
-        "balanced nymph approach"
-      ],
+      "status": "unknown",
+      "read": "Light and pressure read is unavailable.",
+      "positioning": [],
+      "tactics": [],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -307,20 +368,14 @@
     },
     "expected_trout_behavior": "Expect trout to favor the most comfortable feeding lanes while staying close to cover when light is high.",
     "presentation_style": "Prioritize clean drifts, smaller natural patterns, and stocked-trout attractors where appropriate.",
-    "likely_trout_positioning": [
-      "runs",
-      "seams",
-      "structure"
-    ],
-    "recommended_tactics": [
-      "balanced nymph approach"
-    ],
+    "likely_trout_positioning": [],
+    "recommended_tactics": [],
     "recommended_fly_keys": [],
     "fly_reasoning": {},
     "caution_notes": [],
     "reasoning": [
       "Water temperature is unavailable.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "Light and pressure read is unavailable.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
