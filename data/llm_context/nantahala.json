@@ -23,80 +23,44 @@
   "weather_summary": {
     "pressure_inhg": null,
     "air_temp": {
-      "current_f": 22,
-      "low_f": 19.0,
+      "current_f": 19,
+      "low_f": 20.0,
       "high_f": 49.0
     },
     "sky_cover": {
       "min": 0,
-      "max": 73,
-      "avg": 32.02
+      "max": 85,
+      "avg": 37.26
     },
     "humidity": {
-      "min": 34,
-      "max": 78,
-      "avg": 58.61
+      "min": 36,
+      "max": 82,
+      "avg": 60.71
     },
     "rain": {
-      "max_probability_percent": 4,
-      "expected_inches": 0.0
+      "max_probability_percent": 32,
+      "expected_inches": 0.08
     },
     "wind": {
-      "avg_mph": 5.6,
+      "avg_mph": 4.5,
       "max_gust_mph": 29.9,
-      "predominant_direction": "WNW"
+      "predominant_direction": "NW"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-25",
-      "morning": {
-        "sky_cover": {
-          "min": 23,
-          "max": 73,
-          "avg": 47.71
-        },
-        "humidity": {
-          "min": 68,
-          "max": 75,
-          "avg": 72.17
-        },
-        "rain_probability": {
-          "min": 0,
-          "max": 4,
-          "avg": 1.25
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 19.0,
-          "max": 21.0,
-          "avg": 20.0
-        },
-        "wind_mph": {
-          "min": 8.1,
-          "max": 10.4,
-          "avg": 9.23
-        },
-        "wind_gust_mph": {
-          "min": 23.0,
-          "max": 29.9,
-          "avg": 26.45
-        }
-      },
+      "morning": {},
       "afternoon": {
         "sky_cover": {
-          "min": 0,
-          "max": 21,
-          "avg": 7.33
+          "min": 1,
+          "max": 25,
+          "avg": 7.6
         },
         "humidity": {
-          "min": 51,
-          "max": 75,
-          "avg": 65.5
+          "min": 52,
+          "max": 73,
+          "avg": 64.6
         },
         "rain_inches": {
           "min": 0.0,
@@ -105,30 +69,30 @@
         },
         "air_temp_f": {
           "min": 20.0,
-          "max": 30.0,
-          "avg": 25.5
+          "max": 29.0,
+          "avg": 24.25
         },
         "wind_mph": {
-          "min": 10.4,
+          "min": 9.2,
           "max": 11.5,
-          "avg": 10.95
+          "avg": 10.65
         },
         "wind_gust_mph": {
-          "min": 26.5,
-          "max": 26.5,
-          "avg": 26.5
+          "min": 25.3,
+          "max": 29.9,
+          "avg": 28.2
         }
       },
       "evening": {
         "sky_cover": {
           "min": 0,
-          "max": 3,
-          "avg": 1.0
+          "max": 1,
+          "avg": 0.5
         },
         "humidity": {
-          "min": 43,
-          "max": 59,
-          "avg": 48.5
+          "min": 44,
+          "max": 60,
+          "avg": 48.67
         },
         "rain_inches": {
           "min": 0.0,
@@ -137,18 +101,18 @@
         },
         "air_temp_f": {
           "min": 29.0,
-          "max": 34.0,
-          "avg": 32.0
+          "max": 33.0,
+          "avg": 31.2
         },
         "wind_mph": {
           "min": 1.2,
-          "max": 8.1,
-          "avg": 4.82
+          "max": 6.9,
+          "avg": 4.05
         },
         "wind_gust_mph": {
           "min": 9.2,
-          "max": 21.9,
-          "avg": 15.75
+          "max": 20.7,
+          "avg": 14.95
         }
       }
     },
@@ -156,14 +120,14 @@
       "date": "2026-12-25",
       "morning": {
         "sky_cover": {
-          "min": 19,
-          "max": 62,
-          "avg": 39.67
+          "min": 3,
+          "max": 52,
+          "avg": 21.57
         },
         "humidity": {
-          "min": 57,
+          "min": 56,
           "max": 65,
-          "avg": 60.57
+          "avg": 61.43
         },
         "rain_inches": {
           "min": 0.0,
@@ -172,25 +136,25 @@
         },
         "air_temp_f": {
           "min": 23.0,
-          "max": 24.0,
-          "avg": 23.5
+          "max": 25.0,
+          "avg": 24.0
         },
         "wind_gust_mph": {
-          "min": 2.3,
+          "min": 3.5,
           "max": 3.5,
-          "avg": 2.9
+          "avg": 3.5
         }
       },
       "afternoon": {
         "sky_cover": {
-          "min": 39,
-          "max": 68,
-          "avg": 51.67
+          "min": 47,
+          "max": 85,
+          "avg": 64.17
         },
         "humidity": {
-          "min": 35,
-          "max": 59,
-          "avg": 46.0
+          "min": 40,
+          "max": 62,
+          "avg": 51.5
         },
         "rain_inches": {
           "min": 0.0,
@@ -198,31 +162,31 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 25.0,
-          "max": 46.0,
-          "avg": 34.5
+          "min": 24.0,
+          "max": 45.0,
+          "avg": 33.0
         },
         "wind_mph": {
           "min": 1.2,
-          "max": 2.3,
-          "avg": 1.75
+          "max": 1.2,
+          "avg": 1.2
         },
         "wind_gust_mph": {
-          "min": 4.6,
+          "min": 2.3,
           "max": 5.8,
-          "avg": 5.2
+          "avg": 3.7
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 33,
-          "max": 53,
-          "avg": 41.4
+          "min": 32,
+          "max": 73,
+          "avg": 50.17
         },
         "humidity": {
-          "min": 34,
-          "max": 58,
-          "avg": 42.5
+          "min": 36,
+          "max": 63,
+          "avg": 46.6
         },
         "rain_inches": {
           "min": 0.0,
@@ -236,13 +200,13 @@
         },
         "wind_mph": {
           "min": 1.2,
-          "max": 1.2,
-          "avg": 1.2
+          "max": 2.3,
+          "avg": 1.75
         },
         "wind_gust_mph": {
           "min": 6.9,
-          "max": 8.1,
-          "avg": 7.5
+          "max": 9.2,
+          "avg": 8.07
         }
       }
     }
@@ -319,7 +283,7 @@
   "angler_analysis": {
     "quality_score": 5.0,
     "quality_label": "Fair",
-    "best_window": "day2 morning",
+    "best_window": "day2 afternoon",
     "water_temp_read": {
       "status": "unknown",
       "read": "Water temperature is unavailable.",

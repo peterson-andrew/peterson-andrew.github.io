@@ -21,35 +21,35 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 52.2,
-    "flow_cfs": 1490.0,
-    "gage_height_ft": 3.09,
-    "turbidity": 11.2,
-    "observed_at": "2026-12-24T20:15:00.000-05:00"
+    "water_temp_f": 50.7,
+    "flow_cfs": 977.0,
+    "gage_height_ft": 2.37,
+    "turbidity": 7.1,
+    "observed_at": "2026-12-25T03:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.0,
+    "pressure_inhg": 30.15,
     "air_temp": {
-      "current_f": 33,
-      "low_f": 28.0,
+      "current_f": 27,
+      "low_f": 26.0,
       "high_f": 49.0
     },
     "sky_cover": {
       "min": 1,
-      "max": 71,
-      "avg": 26.67
+      "max": 75,
+      "avg": 37.79
     },
     "humidity": {
-      "min": 44,
-      "max": 81,
-      "avg": 63.5
+      "min": 42,
+      "max": 83,
+      "avg": 63.59
     },
     "rain": {
-      "max_probability_percent": null,
-      "expected_inches": 0.0
+      "max_probability_percent": 42,
+      "expected_inches": 0.02
     },
     "wind": {
-      "avg_mph": 7.3,
+      "avg_mph": 5.8,
       "max_gust_mph": 20.7,
       "predominant_direction": "W"
     }
@@ -57,16 +57,12 @@
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-25",
-      "morning": {
-        "sky_cover": {
-          "min": 2,
-          "max": 45,
-          "avg": 23.0
-        },
+      "morning": {},
+      "afternoon": {
         "humidity": {
-          "min": 65,
-          "max": 68,
-          "avg": 66.75
+          "min": 48,
+          "max": 72,
+          "avg": 62.5
         },
         "rain_inches": {
           "min": 0.0,
@@ -74,63 +70,31 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 28.0,
-          "max": 31.0,
-          "avg": 29.5
+          "min": 26.0,
+          "max": 37.0,
+          "avg": 31.8
         },
         "wind_mph": {
           "min": 10.4,
-          "max": 13.8,
-          "avg": 12.1
-        },
-        "wind_gust_mph": {
-          "min": 18.4,
-          "max": 19.6,
-          "avg": 19.0
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 1,
-          "max": 2,
-          "avg": 1.5
-        },
-        "humidity": {
-          "min": 49,
-          "max": 71,
-          "avg": 61.0
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 33.0,
-          "max": 38.0,
-          "avg": 35.67
-        },
-        "wind_mph": {
-          "min": 9.2,
           "max": 12.7,
-          "avg": 10.95
+          "avg": 11.53
         },
         "wind_gust_mph": {
-          "min": 16.1,
+          "min": 17.3,
           "max": 20.7,
-          "avg": 18.42
+          "avg": 18.66
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 1,
+          "min": 2,
           "max": 2,
-          "avg": 1.5
+          "avg": 2.0
         },
         "humidity": {
-          "min": 45,
-          "max": 53,
-          "avg": 47.5
+          "min": 42,
+          "max": 51,
+          "avg": 44.83
         },
         "rain_inches": {
           "min": 0.0,
@@ -138,19 +102,19 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 39.0,
-          "max": 42.0,
-          "avg": 40.5
+          "min": 38.0,
+          "max": 41.0,
+          "avg": 39.4
         },
         "wind_mph": {
-          "min": 5.8,
+          "min": 4.6,
           "max": 11.5,
-          "avg": 9.0
+          "avg": 8.52
         },
         "wind_gust_mph": {
           "min": 10.4,
           "max": 19.6,
-          "avg": 15.66
+          "avg": 15.93
         }
       }
     },
@@ -158,9 +122,9 @@
       "date": "2026-12-25",
       "morning": {
         "sky_cover": {
-          "min": 3,
-          "max": 51,
-          "avg": 26.43
+          "min": 2,
+          "max": 37,
+          "avg": 23.33
         },
         "humidity": {
           "min": 75,
@@ -173,9 +137,14 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 30.0,
+          "min": 29.0,
           "max": 31.0,
-          "avg": 30.5
+          "avg": 30.0
+        },
+        "wind_mph": {
+          "min": 1.2,
+          "max": 1.2,
+          "avg": 1.2
         },
         "wind_gust_mph": {
           "min": 4.6,
@@ -185,14 +154,14 @@
       },
       "afternoon": {
         "sky_cover": {
-          "min": 41,
-          "max": 71,
-          "avg": 50.83
+          "min": 34,
+          "max": 68,
+          "avg": 51.67
         },
         "humidity": {
-          "min": 50,
-          "max": 81,
-          "avg": 67.67
+          "min": 49,
+          "max": 80,
+          "avg": 67.33
         },
         "rain_inches": {
           "min": 0.0,
@@ -200,31 +169,31 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 33.0,
+          "min": 29.0,
           "max": 45.0,
-          "avg": 39.5
+          "avg": 36.17
         },
         "wind_mph": {
-          "min": 1.2,
+          "min": 2.3,
           "max": 3.5,
-          "avg": 2.33
+          "avg": 2.9
         },
         "wind_gust_mph": {
           "min": 5.8,
-          "max": 9.2,
-          "avg": 7.3
+          "max": 8.1,
+          "avg": 6.93
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 25,
-          "max": 44,
-          "avg": 31.67
+          "min": 29,
+          "max": 41,
+          "avg": 35.5
         },
         "humidity": {
-          "min": 44,
-          "max": 57,
-          "avg": 48.4
+          "min": 43,
+          "max": 54,
+          "avg": 46.6
         },
         "rain_inches": {
           "min": 0.0,
@@ -234,7 +203,7 @@
         "air_temp_f": {
           "min": 45.0,
           "max": 49.0,
-          "avg": 47.25
+          "avg": 47.2
         },
         "wind_mph": {
           "min": 2.3,
@@ -243,8 +212,8 @@
         },
         "wind_gust_mph": {
           "min": 6.9,
-          "max": 10.4,
-          "avg": 8.65
+          "max": 9.2,
+          "avg": 8.05
         }
       }
     }
