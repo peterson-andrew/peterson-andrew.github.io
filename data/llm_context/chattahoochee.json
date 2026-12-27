@@ -21,101 +21,44 @@
   },
   "usgs_summary": {
     "site_name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
-    "water_temp_f": 49.3,
-    "flow_cfs": 1680.0,
-    "gage_height_ft": 3.2,
-    "turbidity": 7.8,
-    "observed_at": "2026-12-27T05:15:00.000-05:00"
+    "water_temp_f": 50.5,
+    "flow_cfs": 1190.0,
+    "gage_height_ft": 2.71,
+    "turbidity": 6.8,
+    "observed_at": "2026-12-27T11:15:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.18,
+    "pressure_inhg": 30.17,
     "air_temp": {
-      "current_f": 38,
-      "low_f": 34.0,
+      "current_f": 39,
+      "low_f": 33.0,
       "high_f": 49.0
     },
     "sky_cover": {
       "min": 1,
       "max": 93,
-      "avg": 41.11
+      "avg": 32.33
     },
     "humidity": {
       "min": 62,
       "max": 100,
-      "avg": 86.53
+      "avg": 85.21
     },
     "rain": {
-      "max_probability_percent": 95,
-      "expected_inches": 0.58
+      "max_probability_percent": 43,
+      "expected_inches": 0.02
     },
     "wind": {
-      "avg_mph": 6.4,
-      "max_gust_mph": 17.3,
-      "predominant_direction": "E"
+      "avg_mph": 7.1,
+      "max_gust_mph": 19.6,
+      "predominant_direction": "NE"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-27",
-      "morning": {
-        "sky_cover": {
-          "min": 89,
-          "max": 89,
-          "avg": 89.0
-        },
-        "humidity": {
-          "min": 78,
-          "max": 78,
-          "avg": 78.0
-        },
-        "rain_probability": {
-          "min": 8,
-          "max": 8,
-          "avg": 8.0
-        },
-        "wind_mph": {
-          "min": 6.9,
-          "max": 6.9,
-          "avg": 6.9
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 86,
-          "max": 92,
-          "avg": 89.5
-        },
-        "humidity": {
-          "min": 86,
-          "max": 100,
-          "avg": 96.2
-        },
-        "rain_probability": {
-          "min": 35,
-          "max": 95,
-          "avg": 71.33
-        },
-        "rain_inches": {
-          "min": 0.58,
-          "max": 0.58,
-          "avg": 0.58
-        },
-        "air_temp_f": {
-          "min": 36.0,
-          "max": 39.0,
-          "avg": 37.6
-        },
-        "wind_mph": {
-          "min": 4.6,
-          "max": 5.8,
-          "avg": 5.4
-        },
-        "wind_gust_mph": {
-          "min": 10.4,
-          "max": 11.5,
-          "avg": 10.95
-        }
-      },
+      "morning": {},
+      "afternoon": {},
       "evening": {
         "sky_cover": {
           "min": 81,
@@ -323,8 +266,8 @@
     "Use SEO-friendly language like fishing report, trout fishing, stocked, hatches, and recommended flies."
   ],
   "angler_analysis": {
-    "quality_score": 7.0,
-    "quality_label": "Good",
+    "quality_score": 6.0,
+    "quality_label": "Fair to good",
     "best_window": "day1 morning",
     "water_temp_read": {
       "status": "ideal",
@@ -344,17 +287,20 @@
       "score_adjustment": 2.0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
+      "status": "bright_high_pressure",
+      "read": "High pressure and low cloud cover make this fishable but technical.",
       "positioning": [
-        "runs",
-        "seams",
+        "shade",
+        "deeper runs",
+        "undercut banks",
         "structure"
       ],
       "tactics": [
-        "balanced nymph approach"
+        "smaller natural flies",
+        "careful drifts",
+        "less aggressive presentations"
       ],
-      "score_adjustment": 0.0
+      "score_adjustment": -1.0
     },
     "pressure_trend_read": {
       "status": "unknown",
@@ -373,14 +319,19 @@
       "riffles",
       "runs",
       "seams",
-      "structure"
+      "structure",
+      "shade",
+      "deeper runs",
+      "undercut banks"
     ],
     "recommended_tactics": [
       "nymphs",
       "midges",
       "soft hackles",
       "opportunistic streamers",
-      "balanced nymph approach"
+      "smaller natural flies",
+      "careful drifts",
+      "less aggressive presentations"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -392,10 +343,12 @@
       "pheasant_tail": "A reliable natural nymph when trout are feeding but cautious.",
       "haresear": "General-purpose natural nymph for seams and runs."
     },
-    "caution_notes": [],
+    "caution_notes": [
+      "Bright/high-pressure conditions may make fish cover-oriented and less forgiving."
+    ],
     "reasoning": [
       "Water temperature is in a favorable trout range.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "High pressure and low cloud cover make this fishable but technical.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]

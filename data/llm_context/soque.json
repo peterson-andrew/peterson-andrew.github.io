@@ -22,110 +22,48 @@
   "usgs_summary": {
     "site_name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
     "water_temp_f": null,
-    "flow_cfs": 202.0,
-    "gage_height_ft": 4.49,
+    "flow_cfs": 203.0,
+    "gage_height_ft": 4.5,
     "turbidity": null,
-    "observed_at": "2026-12-27T05:00:00.000-05:00"
+    "observed_at": "2026-12-27T11:00:00.000-05:00"
   },
   "weather_summary": {
     "pressure_inhg": null,
     "air_temp": {
-      "current_f": 32,
-      "low_f": 28.0,
+      "current_f": 38,
+      "low_f": 27.0,
       "high_f": 52.0
     },
     "sky_cover": {
       "min": 1,
-      "max": 100,
-      "avg": 33.73
+      "max": 95,
+      "avg": 26.57
     },
     "humidity": {
       "min": 48,
       "max": 100,
-      "avg": 85.31
+      "avg": 84.07
     },
     "rain": {
-      "max_probability_percent": 97,
-      "expected_inches": 0.43
+      "max_probability_percent": 9,
+      "expected_inches": 0.04
     },
     "wind": {
-      "avg_mph": 3.3,
-      "max_gust_mph": 12.7,
-      "predominant_direction": "E"
+      "avg_mph": 4.4,
+      "max_gust_mph": 19.6,
+      "predominant_direction": "ENE"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-27",
-      "morning": {
-        "sky_cover": {
-          "min": 80,
-          "max": 80,
-          "avg": 80.0
-        },
-        "humidity": {
-          "min": 87,
-          "max": 87,
-          "avg": 87.0
-        },
-        "rain_probability": {
-          "min": 6,
-          "max": 6,
-          "avg": 6.0
-        },
-        "air_temp_f": {
-          "min": 31.0,
-          "max": 31.0,
-          "avg": 31.0
-        },
-        "wind_gust_mph": {
-          "min": 8.1,
-          "max": 8.1,
-          "avg": 8.1
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 89,
-          "max": 100,
-          "avg": 92.8
-        },
-        "humidity": {
-          "min": 88,
-          "max": 97,
-          "avg": 92.25
-        },
-        "rain_probability": {
-          "min": 21,
-          "max": 97,
-          "avg": 60.5
-        },
-        "rain_inches": {
-          "min": 0.43,
-          "max": 0.43,
-          "avg": 0.43
-        },
-        "air_temp_f": {
-          "min": 34.0,
-          "max": 38.0,
-          "avg": 36.25
-        },
-        "wind_mph": {
-          "min": 3.5,
-          "max": 4.6,
-          "avg": 4.05
-        },
-        "wind_gust_mph": {
-          "min": 8.1,
-          "max": 9.2,
-          "avg": 8.83
-        }
-      },
+      "morning": {},
+      "afternoon": {},
       "evening": {
         "sky_cover": {
-          "min": 68,
-          "max": 94,
-          "avg": 82.8
+          "min": 80,
+          "max": 95,
+          "avg": 89.4
         },
         "humidity": {
           "min": 87,
@@ -164,8 +102,8 @@
       "morning": {
         "sky_cover": {
           "min": 2,
-          "max": 12,
-          "avg": 5.67
+          "max": 23,
+          "avg": 8.0
         },
         "humidity": {
           "min": 93,
@@ -315,7 +253,7 @@
   "angler_analysis": {
     "quality_score": 5.0,
     "quality_label": "Fair",
-    "best_window": "day1 morning",
+    "best_window": "day1 evening",
     "water_temp_read": {
       "status": "unknown",
       "read": "Water temperature is unavailable.",

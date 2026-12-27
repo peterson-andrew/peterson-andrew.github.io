@@ -21,96 +21,44 @@
   },
   "usgs_summary": {
     "site_name": "ETOWAH RIVER AT GA 9, NEAR DAWSONVILLE, GA",
-    "water_temp_f": 41.2,
-    "flow_cfs": 212.0,
-    "gage_height_ft": 4.51,
-    "turbidity": 8.0,
-    "observed_at": "2026-12-27T05:00:00.000-05:00"
+    "water_temp_f": 41.4,
+    "flow_cfs": 218.0,
+    "gage_height_ft": 4.54,
+    "turbidity": 7.7,
+    "observed_at": "2026-12-27T11:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": null,
+    "pressure_inhg": 30.13,
     "air_temp": {
-      "current_f": 35,
-      "low_f": 30.0,
+      "current_f": 38,
+      "low_f": 29.0,
       "high_f": 49.0
     },
     "sky_cover": {
       "min": 5,
       "max": 93,
-      "avg": 45.7
+      "avg": 35.43
     },
     "humidity": {
       "min": 59,
       "max": 100,
-      "avg": 87.39
+      "avg": 86.0
     },
     "rain": {
-      "max_probability_percent": 95,
-      "expected_inches": 0.53
+      "max_probability_percent": 40,
+      "expected_inches": 0.01
     },
     "wind": {
-      "avg_mph": 4.3,
-      "max_gust_mph": 15.0,
+      "avg_mph": 4.9,
+      "max_gust_mph": 17.3,
       "predominant_direction": "E"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-27",
-      "morning": {
-        "sky_cover": {
-          "min": 90,
-          "max": 90,
-          "avg": 90.0
-        },
-        "humidity": {
-          "min": 80,
-          "max": 80,
-          "avg": 80.0
-        },
-        "rain_probability": {
-          "min": 9,
-          "max": 9,
-          "avg": 9.0
-        },
-        "air_temp_f": {
-          "min": 36.0,
-          "max": 36.0,
-          "avg": 36.0
-        }
-      },
-      "afternoon": {
-        "sky_cover": {
-          "min": 87,
-          "max": 93,
-          "avg": 91.0
-        },
-        "humidity": {
-          "min": 81,
-          "max": 99,
-          "avg": 93.5
-        },
-        "rain_probability": {
-          "min": 36,
-          "max": 95,
-          "avg": 71.5
-        },
-        "rain_inches": {
-          "min": 0.53,
-          "max": 0.53,
-          "avg": 0.53
-        },
-        "air_temp_f": {
-          "min": 34.0,
-          "max": 38.0,
-          "avg": 36.0
-        },
-        "wind_gust_mph": {
-          "min": 10.4,
-          "max": 10.4,
-          "avg": 10.4
-        }
-      },
+      "morning": {},
+      "afternoon": {},
       "evening": {
         "sky_cover": {
           "min": 76,
@@ -337,10 +285,16 @@
       "score_adjustment": -1.0
     },
     "light_pressure_read": {
-      "status": "unknown",
-      "read": "Light and pressure read is unavailable.",
-      "positioning": [],
-      "tactics": [],
+      "status": "neutral",
+      "read": "Light and pressure do not strongly push the outlook either way.",
+      "positioning": [
+        "runs",
+        "seams",
+        "structure"
+      ],
+      "tactics": [
+        "balanced nymph approach"
+      ],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -359,12 +313,16 @@
     "likely_trout_positioning": [
       "deep pools",
       "slow seams",
-      "softer edges"
+      "softer edges",
+      "runs",
+      "seams",
+      "structure"
     ],
     "recommended_tactics": [
       "slow presentations",
       "small midges",
-      "dead drifts"
+      "dead drifts",
+      "balanced nymph approach"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -379,7 +337,7 @@
     "caution_notes": [],
     "reasoning": [
       "Cold water should slow trout down and push them toward deeper, softer holding water.",
-      "Light and pressure read is unavailable.",
+      "Light and pressure do not strongly push the outlook either way.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
