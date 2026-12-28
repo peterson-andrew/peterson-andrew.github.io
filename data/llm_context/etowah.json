@@ -21,14 +21,14 @@
   },
   "usgs_summary": {
     "site_name": "ETOWAH RIVER AT GA 9, NEAR DAWSONVILLE, GA",
-    "water_temp_f": 41.9,
-    "flow_cfs": 239.0,
-    "gage_height_ft": 4.64,
-    "turbidity": 8.8,
-    "observed_at": "2026-12-27T16:00:00.000-05:00"
+    "water_temp_f": 42.1,
+    "flow_cfs": 243.0,
+    "gage_height_ft": 4.66,
+    "turbidity": 10.2,
+    "observed_at": "2026-12-27T20:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.06,
+    "pressure_inhg": null,
     "air_temp": {
       "current_f": 40,
       "low_f": 30.0,
@@ -36,22 +36,22 @@
     },
     "sky_cover": {
       "min": 13,
-      "max": 80,
-      "avg": 37.86
+      "max": 66,
+      "avg": 32.55
     },
     "humidity": {
       "min": 60,
       "max": 100,
-      "avg": 82.62
+      "avg": 81.55
     },
     "rain": {
-      "max_probability_percent": 18,
+      "max_probability_percent": 0,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 5.6,
+      "avg_mph": 5.8,
       "max_gust_mph": 20.7,
-      "predominant_direction": ""
+      "predominant_direction": "NW"
     }
   },
   "forecast_breakdown": {
@@ -337,16 +337,10 @@
       "score_adjustment": -1.0
     },
     "light_pressure_read": {
-      "status": "neutral",
-      "read": "Light and pressure do not strongly push the outlook either way.",
-      "positioning": [
-        "runs",
-        "seams",
-        "structure"
-      ],
-      "tactics": [
-        "balanced nymph approach"
-      ],
+      "status": "unknown",
+      "read": "Light and pressure read is unavailable.",
+      "positioning": [],
+      "tactics": [],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -365,16 +359,12 @@
     "likely_trout_positioning": [
       "deep pools",
       "slow seams",
-      "softer edges",
-      "runs",
-      "seams",
-      "structure"
+      "softer edges"
     ],
     "recommended_tactics": [
       "slow presentations",
       "small midges",
-      "dead drifts",
-      "balanced nymph approach"
+      "dead drifts"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -389,7 +379,7 @@
     "caution_notes": [],
     "reasoning": [
       "Cold water should slow trout down and push them toward deeper, softer holding water.",
-      "Light and pressure do not strongly push the outlook either way.",
+      "Light and pressure read is unavailable.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
