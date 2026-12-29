@@ -21,84 +21,53 @@
   },
   "usgs_summary": {
     "site_name": "ETOWAH RIVER AT GA 9, NEAR DAWSONVILLE, GA",
-    "water_temp_f": 43.3,
-    "flow_cfs": 218.0,
-    "gage_height_ft": 4.54,
-    "turbidity": 7.7,
-    "observed_at": "2026-12-28T14:00:00.000-05:00"
+    "water_temp_f": 43.2,
+    "flow_cfs": 210.0,
+    "gage_height_ft": 4.5,
+    "turbidity": 7.2,
+    "observed_at": "2026-12-28T20:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": 30.05,
+    "pressure_inhg": 29.97,
     "air_temp": {
-      "current_f": 39,
-      "low_f": 29.0,
-      "high_f": 50.0
+      "current_f": 29,
+      "low_f": 26.0,
+      "high_f": 49.0
     },
     "sky_cover": {
-      "min": 7,
-      "max": 80,
-      "avg": 40.21
+      "min": 12,
+      "max": 69,
+      "avg": 40.2
     },
     "humidity": {
-      "min": 28,
+      "min": 33,
       "max": 100,
-      "avg": 75.05
+      "avg": 69.86
     },
     "rain": {
-      "max_probability_percent": null,
+      "max_probability_percent": 1,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 6.2,
-      "max_gust_mph": 23.0,
-      "predominant_direction": "NW"
+      "avg_mph": 6.0,
+      "max_gust_mph": 21.9,
+      "predominant_direction": "W"
     }
   },
   "forecast_breakdown": {
     "day1": {
       "date": "2026-12-29",
-      "morning": {
-        "sky_cover": {
-          "min": 45,
-          "max": 57,
-          "avg": 50.14
-        },
-        "humidity": {
-          "min": 95,
-          "max": 100,
-          "avg": 98.0
-        },
-        "rain_inches": {
-          "min": 0.0,
-          "max": 0.0,
-          "avg": 0.0
-        },
-        "air_temp_f": {
-          "min": 29.0,
-          "max": 34.0,
-          "avg": 31.5
-        },
-        "wind_mph": {
-          "min": 1.2,
-          "max": 3.5,
-          "avg": 2.33
-        },
-        "wind_gust_mph": {
-          "min": 6.9,
-          "max": 6.9,
-          "avg": 6.9
-        }
-      },
+      "morning": {},
       "afternoon": {
         "sky_cover": {
-          "min": 45,
-          "max": 62,
-          "avg": 52.33
+          "min": 39,
+          "max": 65,
+          "avg": 53.67
         },
         "humidity": {
-          "min": 65,
+          "min": 67,
           "max": 100,
-          "avg": 82.8
+          "avg": 86.2
         },
         "rain_inches": {
           "min": 0.0,
@@ -107,30 +76,35 @@
         },
         "air_temp_f": {
           "min": 30.0,
-          "max": 43.0,
+          "max": 42.0,
           "avg": 37.0
         },
         "wind_mph": {
           "min": 4.6,
-          "max": 11.5,
-          "avg": 8.07
+          "max": 10.4,
+          "avg": 6.92
         },
         "wind_gust_mph": {
-          "min": 10.4,
-          "max": 21.9,
-          "avg": 15.93
+          "min": 8.1,
+          "max": 20.7,
+          "avg": 14.78
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 39,
-          "max": 62,
-          "avg": 44.67
+          "min": 26,
+          "max": 59,
+          "avg": 45.6
         },
         "humidity": {
-          "min": 56,
-          "max": 70,
-          "avg": 60.4
+          "min": 57,
+          "max": 62,
+          "avg": 59.17
+        },
+        "rain_probability": {
+          "min": 0,
+          "max": 1,
+          "avg": 0.5
         },
         "rain_inches": {
           "min": 0.0,
@@ -139,18 +113,18 @@
         },
         "air_temp_f": {
           "min": 41.0,
-          "max": 44.0,
-          "avg": 42.67
+          "max": 43.0,
+          "avg": 42.0
         },
         "wind_mph": {
           "min": 6.9,
-          "max": 12.7,
-          "avg": 10.38
+          "max": 11.5,
+          "avg": 9.22
         },
         "wind_gust_mph": {
-          "min": 17.3,
-          "max": 23.0,
-          "avg": 20.45
+          "min": 16.1,
+          "max": 21.9,
+          "avg": 19.27
         }
       }
     },
@@ -158,14 +132,14 @@
       "date": "2026-12-29",
       "morning": {
         "sky_cover": {
-          "min": 17,
-          "max": 29,
-          "avg": 24.0
+          "min": 20,
+          "max": 33,
+          "avg": 24.57
         },
         "humidity": {
-          "min": 94,
-          "max": 99,
-          "avg": 96.67
+          "min": 88,
+          "max": 95,
+          "avg": 92.0
         },
         "rain_inches": {
           "min": 0.0,
@@ -174,25 +148,25 @@
         },
         "air_temp_f": {
           "min": 29.0,
-          "max": 33.0,
-          "avg": 31.0
+          "max": 32.0,
+          "avg": 30.5
         },
         "wind_gust_mph": {
-          "min": 9.2,
+          "min": 10.4,
           "max": 10.4,
-          "avg": 10.0
+          "avg": 10.4
         }
       },
       "afternoon": {
         "sky_cover": {
-          "min": 31,
-          "max": 41,
-          "avg": 35.17
+          "min": 19,
+          "max": 58,
+          "avg": 32.83
         },
         "humidity": {
           "min": 42,
-          "max": 95,
-          "avg": 70.6
+          "max": 92,
+          "avg": 72.83
         },
         "rain_inches": {
           "min": 0.0,
@@ -200,31 +174,31 @@
           "avg": 0.0
         },
         "air_temp_f": {
-          "min": 33.0,
-          "max": 46.0,
-          "avg": 39.75
+          "min": 32.0,
+          "max": 47.0,
+          "avg": 39.5
         },
         "wind_mph": {
-          "min": 5.8,
-          "max": 5.8,
-          "avg": 5.8
+          "min": 3.5,
+          "max": 4.6,
+          "avg": 4.05
         },
         "wind_gust_mph": {
-          "min": 11.5,
-          "max": 11.5,
-          "avg": 11.5
+          "min": 9.2,
+          "max": 10.4,
+          "avg": 9.8
         }
       },
       "evening": {
         "sky_cover": {
-          "min": 30,
-          "max": 37,
-          "avg": 33.83
+          "min": 59,
+          "max": 69,
+          "avg": 63.0
         },
         "humidity": {
-          "min": 28,
-          "max": 46,
-          "avg": 33.5
+          "min": 33,
+          "max": 44,
+          "avg": 36.33
         },
         "rain_inches": {
           "min": 0.0,
@@ -233,18 +207,18 @@
         },
         "air_temp_f": {
           "min": 44.0,
-          "max": 50.0,
-          "avg": 47.8
+          "max": 49.0,
+          "avg": 46.67
         },
         "wind_mph": {
-          "min": 4.6,
-          "max": 4.6,
-          "avg": 4.6
+          "min": 3.5,
+          "max": 3.5,
+          "avg": 3.5
         },
         "wind_gust_mph": {
           "min": 9.2,
-          "max": 12.7,
-          "avg": 10.95
+          "max": 11.5,
+          "avg": 10.35
         }
       }
     }
@@ -320,7 +294,7 @@
   "angler_analysis": {
     "quality_score": 4.0,
     "quality_label": "Fair",
-    "best_window": "day1 morning",
+    "best_window": "day2 evening",
     "water_temp_read": {
       "status": "cold",
       "read": "Cold water should slow trout down and push them toward deeper, softer holding water.",
