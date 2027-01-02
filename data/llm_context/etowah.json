@@ -21,79 +21,47 @@
   },
   "usgs_summary": {
     "site_name": "ETOWAH RIVER AT GA 9, NEAR DAWSONVILLE, GA",
-    "water_temp_f": 38.7,
-    "flow_cfs": 160.0,
-    "gage_height_ft": 4.23,
-    "turbidity": 5.5,
-    "observed_at": "2027-01-01T12:00:00.000-05:00"
+    "water_temp_f": 40.6,
+    "flow_cfs": 157.0,
+    "gage_height_ft": 4.21,
+    "turbidity": 5.2,
+    "observed_at": "2027-01-01T22:00:00.000-05:00"
   },
   "weather_summary": {
-    "pressure_inhg": null,
+    "pressure_inhg": 30.23,
     "air_temp": {
-      "current_f": 51,
+      "current_f": 42,
       "low_f": 38.0,
       "high_f": 61.0
     },
     "sky_cover": {
-      "min": 10,
-      "max": 79,
-      "avg": 49.31
+      "min": 18,
+      "max": 84,
+      "avg": 58.53
     },
     "humidity": {
-      "min": 46,
+      "min": 56,
       "max": 95,
-      "avg": 74.42
+      "avg": 75.52
     },
     "rain": {
-      "max_probability_percent": 6,
+      "max_probability_percent": 11,
       "expected_inches": 0.0
     },
     "wind": {
-      "avg_mph": 4.7,
+      "avg_mph": 4.9,
       "max_gust_mph": 16.1,
-      "predominant_direction": "SW"
+      "predominant_direction": ""
     }
   },
   "forecast_breakdown": {
     "day1": {
-      "date": "2027-01-01",
-      "morning": {},
-      "afternoon": {},
-      "evening": {
-        "sky_cover": {
-          "min": 10,
-          "max": 79,
-          "avg": 48.25
-        },
-        "humidity": {
-          "min": 46,
-          "max": 59,
-          "avg": 51.25
-        },
-        "air_temp_f": {
-          "min": 46.0,
-          "max": 52.0,
-          "avg": 49.0
-        },
-        "wind_mph": {
-          "min": 2.3,
-          "max": 2.3,
-          "avg": 2.3
-        },
-        "wind_gust_mph": {
-          "min": 5.8,
-          "max": 8.1,
-          "avg": 6.93
-        }
-      }
-    },
-    "day2": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "morning": {
         "sky_cover": {
-          "min": 52,
-          "max": 65,
-          "avg": 58.17
+          "min": 59,
+          "max": 82,
+          "avg": 71.14
         },
         "humidity": {
           "min": 72,
@@ -122,15 +90,15 @@
         },
         "wind_gust_mph": {
           "min": 5.8,
-          "max": 8.1,
-          "avg": 6.93
+          "max": 9.2,
+          "avg": 7.5
         }
       },
       "afternoon": {
         "sky_cover": {
-          "min": 22,
-          "max": 70,
-          "avg": 48.83
+          "min": 34,
+          "max": 68,
+          "avg": 48.6
         },
         "humidity": {
           "min": 73,
@@ -158,16 +126,16 @@
           "avg": 4.6
         },
         "wind_gust_mph": {
-          "min": 9.2,
+          "min": 10.4,
           "max": 11.5,
-          "avg": 10.37
+          "avg": 10.95
         }
       },
       "evening": {
         "sky_cover": {
           "min": 19,
-          "max": 33,
-          "avg": 28.0
+          "max": 53,
+          "avg": 33.33
         },
         "humidity": {
           "min": 63,
@@ -186,13 +154,107 @@
         },
         "wind_mph": {
           "min": 3.5,
-          "max": 5.8,
-          "avg": 4.63
+          "max": 3.5,
+          "avg": 3.5
         },
         "wind_gust_mph": {
           "min": 6.9,
           "max": 12.7,
           "avg": 9.92
+        }
+      }
+    },
+    "day2": {
+      "date": "2027-01-02",
+      "morning": {
+        "sky_cover": {
+          "min": 71,
+          "max": 84,
+          "avg": 77.14
+        },
+        "humidity": {
+          "min": 72,
+          "max": 90,
+          "avg": 79.43
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 39.0,
+          "max": 43.0,
+          "avg": 40.75
+        },
+        "wind_mph": {
+          "min": 4.6,
+          "max": 6.9,
+          "avg": 5.77
+        },
+        "wind_gust_mph": {
+          "min": 11.5,
+          "max": 16.1,
+          "avg": 13.82
+        }
+      },
+      "afternoon": {
+        "sky_cover": {
+          "min": 64,
+          "max": 69,
+          "avg": 66.2
+        },
+        "humidity": {
+          "min": 62,
+          "max": 73,
+          "avg": 68.75
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 38.0,
+          "max": 44.0,
+          "avg": 41.0
+        },
+        "wind_gust_mph": {
+          "min": 15.0,
+          "max": 15.0,
+          "avg": 15.0
+        }
+      },
+      "evening": {
+        "sky_cover": {
+          "min": 61,
+          "max": 68,
+          "avg": 64.8
+        },
+        "humidity": {
+          "min": 56,
+          "max": 62,
+          "avg": 58.4
+        },
+        "rain_inches": {
+          "min": 0.0,
+          "max": 0.0,
+          "avg": 0.0
+        },
+        "air_temp_f": {
+          "min": 44.0,
+          "max": 48.0,
+          "avg": 46.33
+        },
+        "wind_mph": {
+          "min": 4.6,
+          "max": 5.8,
+          "avg": 5.2
+        },
+        "wind_gust_mph": {
+          "min": 9.2,
+          "max": 13.8,
+          "avg": 11.52
         }
       }
     }
@@ -268,7 +330,7 @@
   "angler_analysis": {
     "quality_score": 4.0,
     "quality_label": "Fair",
-    "best_window": "day2 morning",
+    "best_window": "day1 morning",
     "water_temp_read": {
       "status": "cold",
       "read": "Cold water should slow trout down and push them toward deeper, softer holding water.",
@@ -285,10 +347,16 @@
       "score_adjustment": -1.0
     },
     "light_pressure_read": {
-      "status": "unknown",
-      "read": "Light and pressure read is unavailable.",
-      "positioning": [],
-      "tactics": [],
+      "status": "neutral",
+      "read": "Light and pressure do not strongly push the outlook either way.",
+      "positioning": [
+        "runs",
+        "seams",
+        "structure"
+      ],
+      "tactics": [
+        "balanced nymph approach"
+      ],
       "score_adjustment": 0.0
     },
     "pressure_trend_read": {
@@ -307,12 +375,16 @@
     "likely_trout_positioning": [
       "deep pools",
       "slow seams",
-      "softer edges"
+      "softer edges",
+      "runs",
+      "seams",
+      "structure"
     ],
     "recommended_tactics": [
       "slow presentations",
       "small midges",
-      "dead drifts"
+      "dead drifts",
+      "balanced nymph approach"
     ],
     "recommended_fly_keys": [
       "zebra_midge",
@@ -327,7 +399,7 @@
     "caution_notes": [],
     "reasoning": [
       "Cold water should slow trout down and push them toward deeper, softer holding water.",
-      "Light and pressure read is unavailable.",
+      "Light and pressure do not strongly push the outlook either way.",
       "Pressure trend is unavailable.",
       "No recent stocking signal is available."
     ]
